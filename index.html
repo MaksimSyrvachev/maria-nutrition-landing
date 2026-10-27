@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мария Короткова | Нутрициолог</title>
+<meta name="description" content="Нутрициолог Мария Короткова. Сопровождение в платформе Biogenom: детокс, противовоспалительный протокол, восполнение дефицитов, гормональная поддержка и питание без диет.">
+<meta name="theme-color" content="#f2f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a15" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Мария Короткова | Нутрициолог">
+<meta property="og:description" content="Устали болеть каждый сезон? Разберёмся, что происходит с вашим организмом. Бесплатная консультация.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/maria-studio.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231f4a3a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23a8283f'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/maria-studio.jpg">
+
+<style>
+@font-face{font-family:"Onest";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/onest-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/onest-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* Palette: forest green as the base, one accent (berry, taken from the hair and blazer in the photos). */
+:root{
+  --bg:#f2f5f0;
+  --surface:#ffffff;
+  --sage-1:#e3ebe2;
+  --sage-2:#cddccd;
+  --berry-tint:#f4e2e6;
+  --ink:#17261f;
+  --muted:#4d5f56;
+  --line:#c9d6ca;
+  --green:#1f4a3a;
+  --panel:#183829;
+  --panel-ink:#eef3ec;
+  --panel-muted:#b7cbbd;
+  --accent:#a8283f;
+  --accent-hover:#8f2035;
+  --on-accent:#ffffff;
+  --shadow:0 18px 40px -22px rgba(23,56,41,.35);
+  --r-card:24px;
+  --r-img:28px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1a15;
+    --surface:#172620;
+    --sage-1:#1b2c24;
+    --sage-2:#24392f;
+    --berry-tint:#2f1d24;
+    --ink:#e9f0ea;
+    --muted:#a3b5aa;
+    --line:#2b4136;
+    --green:#8fc3a8;
+    --panel:#1d3b2d;
+    --panel-ink:#eef3ec;
+    --panel-muted:#b7cbbd;
+    --accent:#c23a55;
+    --accent-hover:#d24a65;
+    --shadow:0 18px 40px -22px rgba(0,0,0,.7);
+  }
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (min-width:1024px) and (min-height:700px){
+  html{scroll-snap-type:y proximity}
+}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.ic{width:1.5em;height:1.5em;flex:none;display:block}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding-inline:clamp(20px,4vw,48px)}
+
+/* Slides */
+.slide{
+  min-height:100dvh;display:flex;align-items:center;
+  padding-block:clamp(88px,11vh,120px) clamp(48px,8vh,88px);
+  scroll-snap-align:start;scroll-margin-top:0;
+}
+.slide > .wrap{width:100%}
+
+/* Type */
+.eyebrow{font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.h1{font-size:clamp(2.5rem,5.1vw,4.6rem);font-weight:600;line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+.h2{font-size:clamp(2rem,3.9vw,3.4rem);font-weight:600;line-height:1.08;letter-spacing:-.028em;text-wrap:balance}
+.h3{font-size:1.25rem;font-weight:600;line-height:1.25;letter-spacing:-.01em}
+.lead{font-size:clamp(1.0625rem,1.5vw,1.3125rem);color:var(--muted);max-width:34em;text-wrap:pretty}
+.muted{color:var(--muted)}
+
+/* Button: pill, one label for one intent */
+.btn{
+  display:inline-flex;align-items:center;gap:.7em;white-space:nowrap;
+  background:var(--accent);color:var(--on-accent);text-decoration:none;
+  font-weight:600;font-size:1.0625rem;line-height:1;
+  padding:1.1em 1.6em;border-radius:999px;
+  box-shadow:0 14px 28px -14px color-mix(in srgb,var(--accent) 70%,transparent);
+  transition:transform .35s var(--ease),background-color .2s,box-shadow .35s var(--ease);
+}
+.btn:hover{background:var(--accent-hover);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn .ic{width:1.35em;height:1.35em}
+.btn .arrow{transition:transform .35s var(--ease)}
+.btn:hover .arrow{transform:translate(3px,-3px)}
+.btn--light{background:var(--panel-ink);color:var(--panel);box-shadow:0 14px 30px -16px rgba(0,0,0,.5)}
+.btn--light:hover{background:#fff}
+
+/* Nav */
+.nav{
+  position:fixed;inset:0 0 auto 0;height:68px;z-index:40;
+  display:flex;align-items:center;
+  background:color-mix(in srgb,var(--bg) 82%,transparent);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;transition:border-color .3s;
+}
+.nav.scrolled{border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.15}
+.brand b{font-size:1.0625rem;font-weight:600;letter-spacing:-.01em}
+.brand span{font-size:.8125rem;color:var(--muted)}
+.nav .btn{padding:.85em 1.25em;font-size:.9375rem;box-shadow:none}
+.nav .btn .ic--tg{display:none}
+
+/* Side dots (presentation navigation) */
+.dots{position:fixed;right:clamp(10px,1.6vw,26px);top:50%;transform:translateY(-50%);z-index:30;display:none;flex-direction:column;gap:6px}
+@media (min-width:1100px){.dots{display:flex}}
+.dots a{position:relative;display:block;width:28px;height:22px;text-decoration:none}
+.dots a::before{content:"";position:absolute;top:50%;right:8px;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--sage-2);transition:background-color .3s,transform .3s var(--ease)}
+.dots a.on::before{background:var(--accent);transform:scale(1.5)}
+.dots a:hover::before{background:var(--green)}
+.dots a span{
+  position:absolute;right:30px;top:50%;transform:translateY(-50%) translateX(6px);
+  background:var(--ink);color:var(--bg);font-size:.8125rem;line-height:1;white-space:nowrap;
+  padding:.5em .8em;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s var(--ease);
+}
+.dots a:hover span,.dots a:focus-visible span{opacity:1;transform:translateY(-50%)}
+
+/* 1. Hero */
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,80px);align-items:center}
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(18px,2.6vh,28px)}
+.hero-copy .lead{max-width:27em}
+.cta-row{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:6px}
+.cta-row small{font-size:.9375rem;color:var(--muted);max-width:26em;line-height:1.45}
+.hero-photo{position:relative;justify-self:end;width:min(100%,520px)}
+.hero-photo::before{
+  content:"";position:absolute;z-index:0;inset:8% -8% -6% 10%;
+  background:var(--sage-2);border-radius:var(--r-img);
+}
+.hero-photo img{
+  position:relative;z-index:1;width:100%;aspect-ratio:4/5;max-height:calc(100dvh - 170px);
+  object-fit:cover;object-position:50% 12%;border-radius:var(--r-img);
+  box-shadow:var(--shadow);
+}
+
+/* 2. Recognition */
+.know .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.know-head{display:flex;flex-direction:column;gap:28px}
+.verdict{
+  font-size:clamp(1.125rem,1.7vw,1.4rem);line-height:1.45;font-weight:500;
+  padding:1.25em 1.4em;border-radius:var(--r-card);background:var(--berry-tint);max-width:28em;text-wrap:pretty;
+}
+.verdict b{color:var(--accent);font-weight:600}
+.symptoms{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.symptoms li{display:flex;align-items:center;gap:22px;padding:clamp(20px,3.4vh,32px) 0;border-top:1px solid var(--line);font-size:clamp(1.125rem,1.9vw,1.5rem);line-height:1.35;font-weight:500;letter-spacing:-.01em}
+.symptoms li:last-child{border-bottom:1px solid var(--line)}
+.symptoms .badge{width:64px;height:64px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center;flex:none}
+.symptoms .badge .ic{width:30px;height:30px}
+
+/* 3. How it works: bento */
+.how .wrap{display:flex;flex-direction:column;gap:clamp(28px,5vh,52px)}
+.how-head{display:flex;flex-direction:column;gap:14px;max-width:34em}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(12px,1.6vw,20px)}
+.tile{
+  position:relative;border-radius:var(--r-card);padding:clamp(22px,2.6vw,34px);
+  display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:clamp(180px,26vh,250px);
+  transition:transform .45s var(--ease);
+}
+.tile:hover{transform:translateY(-4px)}
+.tile .num{font-size:clamp(2.6rem,4.4vw,4rem);font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--green);opacity:.9}
+.tile .ic-top{position:absolute;right:clamp(20px,2.4vw,30px);top:clamp(20px,2.4vw,30px);width:34px;height:34px;color:var(--green);opacity:.75}
+.tile p{color:var(--muted);margin-top:8px;max-width:30em}
+.tile--a{grid-column:span 2;background:var(--sage-1)}
+.tile--b{grid-column:span 4;background:var(--surface);box-shadow:var(--shadow)}
+.tile--c{grid-column:span 4;background:var(--sage-2)}
+.tile--d{grid-column:span 2;background:var(--berry-tint)}
+.tile--d .num,.tile--d .ic-top{color:var(--accent)}
+.how-note{display:flex;gap:14px;align-items:center;font-size:clamp(1.0625rem,1.5vw,1.25rem);font-weight:500;max-width:46em;text-wrap:pretty}
+.how-note .ic{width:28px;height:28px;color:var(--accent)}
+
+/* 4. Program: stairs */
+.program .wrap{display:flex;flex-direction:column;gap:clamp(36px,6vh,64px)}
+.program-head{display:flex;flex-direction:column;gap:14px;max-width:36em}
+.stairs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.4vw,18px);padding-bottom:clamp(0px,7vw,110px)}
+.stair{
+  background:var(--surface);border-radius:var(--r-card);padding:clamp(20px,2vw,28px);
+  display:flex;flex-direction:column;gap:16px;box-shadow:var(--shadow);
+  transition:transform .45s var(--ease);
+}
+.stair:nth-child(2){margin-top:clamp(0px,2.4vw,36px)}
+.stair:nth-child(3){margin-top:clamp(0px,4.8vw,72px)}
+.stair:nth-child(4){margin-top:clamp(0px,7.2vw,108px)}
+.stair:nth-child(5){margin-top:clamp(0px,9.6vw,144px);background:var(--green);color:var(--bg)}
+.stair .badge{width:52px;height:52px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center}
+.stair .badge .ic{width:26px;height:26px}
+.stair p{font-size:.9688rem;color:var(--muted);line-height:1.5}
+.stair:nth-child(5) p{color:color-mix(in srgb,var(--bg) 82%,transparent)}
+.stair:nth-child(5) .badge{background:color-mix(in srgb,var(--bg) 16%,transparent);color:var(--bg)}
+.stair:hover{transform:translateY(-5px)}
+
+/* 5. About */
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.about-photo img{
+  width:100%;max-width:470px;aspect-ratio:4/5;max-height:calc(100dvh - 190px);object-fit:cover;object-position:50% 38%;
+  border-radius:var(--r-img);box-shadow:var(--shadow);
+}
+.about-copy{display:flex;flex-direction:column;gap:clamp(18px,3vh,28px);max-width:36em}
+.focus{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.focus li{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.7em 1.15em .7em .9em;font-weight:500}
+.focus .ic{width:22px;height:22px;color:var(--green)}
+.platform{display:flex;gap:16px;padding:1.2em 1.4em;border-radius:var(--r-card);background:var(--sage-1)}
+.platform .ic{width:30px;height:30px;color:var(--green);margin-top:2px}
+
+/* 6. Final CTA */
+.final{padding-block:clamp(88px,11vh,120px) clamp(24px,4vh,40px)}
+.panel{
+  position:relative;overflow:hidden;
+  background:var(--panel);color:var(--panel-ink);border-radius:calc(var(--r-img) + 8px);
+  padding:clamp(36px,7vw,96px) clamp(24px,6vw,88px);
+  display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,72px);align-items:center;
+}
+.panel::after{
+  content:"";position:absolute;width:520px;height:520px;right:-140px;top:-180px;border-radius:50%;
+  background:color-mix(in srgb,var(--panel-ink) 7%,transparent);pointer-events:none;
+}
+.panel > *{position:relative;z-index:1}
+.panel-copy{display:flex;flex-direction:column;gap:22px}
+.panel .lead{color:var(--panel-muted)}
+.panel-act{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.handle{color:var(--panel-muted);font-size:.9688rem}
+.handle a{color:var(--panel-ink);text-underline-offset:4px}
+.footer{padding-block:28px 36px;font-size:.875rem;color:var(--muted)}
+.footer .wrap{display:flex;flex-direction:column;gap:10px}
+.footer p{max-width:60em;line-height:1.55}
+
+/* Motion: hierarchy on load, reveal on scroll */
+@media (prefers-reduced-motion:no-preference){
+  .rise{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0) * 90ms)}
+  .rise.in{opacity:1;transform:none}
+  .hero-photo.rise{transform:translateY(26px) scale(.98)}
+  .hero-photo.rise.in{transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn,.tile,.stair,.btn .arrow{transition:none}
+}
+
+/* Tablet and phone: every multi-column layout collapses to one column */
+@media (max-width:1023px){
+  .hero .wrap,.know .wrap,.about .wrap,.panel{grid-template-columns:1fr}
+  .slide{min-height:auto}
+  .hero{min-height:100dvh}
+  .hero-photo{justify-self:center;width:min(100%,420px)}
+  .hero-photo img{max-height:none}
+  .about-photo img{max-width:none;max-height:none}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .tile--a,.tile--b,.tile--c,.tile--d{grid-column:span 1}
+  .stairs{grid-template-columns:repeat(2,1fr);padding-bottom:0}
+  .stair:nth-child(n){margin-top:0}
+  .stair:nth-child(5){grid-column:1/-1}
+}
+@media (max-width:640px){
+  body{font-size:1rem}
+  .nav .btn span{display:none}
+  .nav .btn{padding:.8em;width:46px;height:46px;justify-content:center}
+  .nav .btn .ic--tg{display:block}
+  .nav .btn .arrow{display:none}
+  .btn{white-space:normal;text-align:left}
+  .hero-copy .btn{width:100%;justify-content:center;text-align:center}
+  .hero .slide,.slide{padding-block:84px 44px}
+  .hero{min-height:auto}
+  .bento,.stairs{grid-template-columns:1fr}
+  .tile{min-height:0}
+  .stair:nth-child(5){grid-column:auto}
+  .symptoms .badge{width:52px;height:52px}
+  .panel-act .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+
+<body>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Мария Короткова, на главный экран">
+      <b>Мария Короткова</b>
+      <span>Нутрициолог</span>
+    </a>
+    <a class="btn" href="https://t.me/korotkova_masha" target="_blank" rel="noopener" aria-label="Записаться на консультацию в Telegram">
+      <span>Записаться на консультацию</span><svg class="ic ic--tg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19Zm-61.14,36L78.15,126.35l-49.6-9.73ZM88,200V152.52l24.79,21.74Zm87.53,8L92.85,135.5l119-85.29Z"/></svg><svg class="ic arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+    </a>
+  </div>
+</header>
+
+<nav class="dots" aria-label="Разделы страницы">
+  <a href="#top" class="on" aria-label="Начало"><span>Начало</span></a>
+  <a href="#know" aria-label="Знакомо?"><span>Знакомо?</span></a>
+  <a href="#how" aria-label="Как проходит сопровождение"><span>Как это работает</span></a>
+  <a href="#program" aria-label="Программа"><span>Программа</span></a>
+  <a href="#about" aria-label="Обо мне"><span>Обо мне</span></a>
+  <a href="#contact" aria-label="Связаться"><span>Связаться</span></a>
+</nav>
+
+<main>
+  <!-- 1. Cover -->
+  <section class="slide hero" id="top" data-slide>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow rise" style="--d:0">Нутрициолог Мария Короткова</p>
+        <h1 class="h1 rise" style="--d:1">Устали болеть каждый сезон?</h1>
+        <p class="lead rise" style="--d:2">Разберёмся, что происходит с вашим организмом. Сопровождение в Biogenom и питание без диет.</p>
+        <div class="cta-row rise" style="--d:3">
+          <a class="btn" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
+            <span>Записаться на бесплатную консультацию</span><svg class="ic arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+          </a>
+          <small>Это бесплатно. Вы ни к чему не обязываетесь: просто посмотрим, подходит ли вам формат.</small>
+        </div>
+      </div>
+      <div class="hero-photo rise" style="--d:2">
+        <img src="img/maria-studio.jpg" width="885" height="1280" alt="Мария Короткова, нутрициолог" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Recognition -->
+  <section class="slide know" id="know" data-slide>
+    <div class="wrap">
+      <div class="know-head">
+        <h2 class="h2 rise">Вам это знакомо?</h2>
+        <p class="verdict rise" style="--d:1">Это не «слабый иммунитет». Это <b>сигнал, что в организме есть сбой</b>, который добавками не закрыть.</p>
+      </div>
+      <ul class="symptoms">
+        <li class="rise" style="--d:1"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M136,108a28,28,0,1,0-28,28A28,28,0,0,0,136,108Zm-28,12a12,12,0,1,1,12-12A12,12,0,0,1,108,120Zm68-8a16,16,0,1,1-16,16A16,16,0,0,1,176,112Zm-32,64a16,16,0,1,1-16-16A16,16,0,0,1,144,176Zm96-56H223.66a95.52,95.52,0,0,0-22.39-53.95l12.39-12.39a8,8,0,0,0-11.32-11.32L190,54.73A95.52,95.52,0,0,0,136,32.34V16a8,8,0,0,0-16,0V32.34A95.52,95.52,0,0,0,66.05,54.73L53.66,42.34A8,8,0,0,0,42.34,53.66L54.73,66.05a95.52,95.52,0,0,0-22.39,54H16a8,8,0,0,0,0,16H32.34A95.52,95.52,0,0,0,54.73,190L42.34,202.34a8,8,0,0,0,11.32,11.32l12.39-12.39a95.52,95.52,0,0,0,54,22.39V240a8,8,0,0,0,16,0V223.66A95.52,95.52,0,0,0,190,201.27l12.39,12.39a8,8,0,0,0,11.32-11.32L201.27,190A95.52,95.52,0,0,0,223.66,136H240a8,8,0,0,0,0-16ZM128,208a80,80,0,1,1,80-80A80.09,80.09,0,0,1,128,208Z"/></svg></span>Болею 3-4 раза в год, особенно в межсезонье</li>
+        <li class="rise" style="--d:2"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216.42,39.6a53.26,53.26,0,0,0-75.32,0L39.6,141.09a53.26,53.26,0,0,0,75.32,75.31h0L216.43,114.91A53.31,53.31,0,0,0,216.42,39.6ZM103.61,205.09h0a37.26,37.26,0,0,1-52.7-52.69L96,107.31,148.7,160ZM205.11,103.6,160,148.69,107.32,96l45.1-45.09a37.26,37.26,0,0,1,52.69,52.69ZM189.68,82.34a8,8,0,0,1,0,11.32l-24,24a8,8,0,1,1-11.31-11.32l24-24A8,8,0,0,1,189.68,82.34Z"/></svg></span>Пью противовирусные и иммунные добавки, но всё равно болею</li>
+        <li class="rise" style="--d:3"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,56H32A24,24,0,0,0,8,80v96a24,24,0,0,0,24,24H200a24,24,0,0,0,24-24V80A24,24,0,0,0,200,56Zm8,120a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H200a8,8,0,0,1,8,8ZM64,96v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Zm192,0v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Z"/></svg></span>После каждой простуды долго восстанавливаюсь: нет энергии, «туман в голове»</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. How it works -->
+  <section class="slide how" id="how" data-slide>
+    <div class="wrap">
+      <div class="how-head">
+        <h2 class="h2 rise">Как проходит сопровождение</h2>
+      </div>
+      <div class="bento">
+        <article class="tile tile--a rise" style="--d:0">
+          <svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M168,152a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,152Zm-8-40H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm56-64V216a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V48A16,16,0,0,1,56,32H92.26a47.92,47.92,0,0,1,71.48,0H200A16,16,0,0,1,216,48ZM96,64h64a32,32,0,0,0-64,0ZM200,48H173.25A47.93,47.93,0,0,1,176,64v8a8,8,0,0,1-8,8H88a8,8,0,0,1-8-8V64a47.93,47.93,0,0,1,2.75-16H56V216H200Z"/></svg>
+          <span class="num">1</span>
+          <div><h3 class="h3">Регистрация в Biogenom</h3><p>Заполняете анкету о здоровье, это 15-20 минут.</p></div>
+        </article>
+        <article class="tile tile--b rise" style="--d:1">
+          <svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.07,186.76a80,80,0,0,0-62.5-114.17A80,80,0,1,0,23.93,138.76l-7.27,24.71a16,16,0,0,0,19.87,19.87l24.71-7.27a80.39,80.39,0,0,0,25.18,7.35,80,80,0,0,0,108.34,40.65l24.71,7.27a16,16,0,0,0,19.87-19.86ZM62,159.5a8.28,8.28,0,0,0-2.26.32L32,168l8.17-27.76a8,8,0,0,0-.63-6,64,64,0,1,1,26.26,26.26A8,8,0,0,0,62,159.5Zm153.79,28.73L224,216l-27.76-8.17a8,8,0,0,0-6,.63,64.05,64.05,0,0,1-85.87-24.88A79.93,79.93,0,0,0,174.7,89.71a64,64,0,0,1,41.75,92.48A8,8,0,0,0,215.82,188.23Z"/></svg>
+          <span class="num">2</span>
+          <div><h3 class="h3">Бесплатная консультация со мной</h3><p>Разбираем вашу ситуацию и определяем, с чего начать.</p></div>
+        </article>
+        <article class="tile tile--c rise" style="--d:2">
+          <svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,168a32.06,32.06,0,0,0-31,24H72a32,32,0,0,1,0-64h96a40,40,0,0,0,0-80H72a8,8,0,0,0,0,16h96a24,24,0,0,1,0,48H72a48,48,0,0,0,0,96h97a32,32,0,1,0,31-40Zm0,48a16,16,0,1,1,16-16A16,16,0,0,1,200,216Z"/></svg>
+          <span class="num">3</span>
+          <div><h3 class="h3">Поэтапная программа</h3><p>Детокс, противовоспалительный протокол, дефициты, гормональная поддержка, питание.</p></div>
+        </article>
+        <article class="tile tile--d rise" style="--d:3">
+          <svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-38.34-85.66a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L116,164.69l42.34-42.35A8,8,0,0,1,169.66,122.34Z"/></svg>
+          <span class="num">4</span>
+          <div><h3 class="h3">Сопровождение в течение года</h3><p>Я вижу вашу карту в системе и корректирую план.</p></div>
+        </article>
+      </div>
+      <p class="how-note rise"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Без диет и запретов. С постепенным снижением веса и с пониманием, что делать, чтобы простуды перестали быть нормой.</span></p>
+    </div>
+  </section>
+
+  <!-- 4. Program -->
+  <section class="slide program" id="program" data-slide>
+    <div class="wrap">
+      <div class="program-head">
+        <h2 class="h2 rise">Программа идёт по этапам</h2>
+        <p class="lead rise" style="--d:1">Каждый следующий этап опирается на предыдущий.</p>
+      </div>
+      <ol class="stairs">
+        <li class="stair rise" style="--d:0"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Zm55.89-62.66a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z"/></svg></span><h3 class="h3">Детокс</h3><p>Бережно снижаем нагрузку на организм.</p></li>
+        <li class="stair rise" style="--d:1"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z"/></svg></span><h3 class="h3">Противовоспалительный протокол</h3><p>Работаем с воспалением, которое влияет на иммунный ответ.</p></li>
+        <li class="stair rise" style="--d:2"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"/></svg></span><h3 class="h3">Восполнение дефицитов</h3><p>Находим, чего организму не хватает, и восполняем.</p></li>
+        <li class="stair rise" style="--d:3"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M245.83,121.63a15.53,15.53,0,0,0-9.52-7.33,73.51,73.51,0,0,0-22.17-2.22c4-19.85,1-35.55-2.06-44.86a16.15,16.15,0,0,0-18.79-10.88,85.53,85.53,0,0,0-28.55,12.12,94.58,94.58,0,0,0-27.11-33.25,16.05,16.05,0,0,0-19.26,0A94.48,94.48,0,0,0,91.26,68.46,85.53,85.53,0,0,0,62.71,56.34,16.15,16.15,0,0,0,43.92,67.22c-3,9.31-6,25-2.06,44.86a73.51,73.51,0,0,0-22.17,2.22,15.53,15.53,0,0,0-9.52,7.33,16,16,0,0,0-1.6,12.27c3.39,12.57,13.8,36.48,45.33,55.32S113.13,208,128.05,208s42.67,0,74-18.78c31.53-18.84,41.94-42.75,45.33-55.32A16,16,0,0,0,245.83,121.63ZM59.14,72.14a.2.2,0,0,1,.23-.15A70.43,70.43,0,0,1,85.18,83.66,118.65,118.65,0,0,0,80,119.17c0,18.74,3.77,34,9.11,46.28A123.59,123.59,0,0,1,69.57,140C51.55,108.62,55.3,84,59.14,72.14Zm3,103.35C35.47,159.57,26.82,140.05,24,129.7a59.82,59.82,0,0,1,22.5-1.17,129.08,129.08,0,0,0,9.15,19.41,142.28,142.28,0,0,0,34,39.56A114.92,114.92,0,0,1,62.1,175.49ZM128,190.4c-9.33-6.94-32-28.23-32-71.23C96,76.7,118.38,55.24,128,48c9.62,7.26,32,28.72,32,71.19C160,162.17,137.33,183.46,128,190.4ZM170.82,83.66A70.43,70.43,0,0,1,196.63,72a.2.2,0,0,1,.23.15C200.7,84,204.45,108.62,186.43,140a123.32,123.32,0,0,1-19.54,25.48c5.34-12.26,9.11-27.54,9.11-46.28A118.65,118.65,0,0,0,170.82,83.66ZM232,129.72c-2.77,10.25-11.4,29.81-38.09,45.77a114.92,114.92,0,0,1-27.55,12,142.28,142.28,0,0,0,34-39.56,129.08,129.08,0,0,0,9.15-19.41A59.69,59.69,0,0,1,232,129.71Z"/></svg></span><h3 class="h3">Гормональная поддержка</h3><p>Поддерживаем гормональный баланс.</p></li>
+        <li class="stair rise" style="--d:4"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,104h-8.37a88,88,0,0,0-175.26,0H32a8,8,0,0,0-8,8,104.35,104.35,0,0,0,56,92.28V208a16,16,0,0,0,16,16h64a16,16,0,0,0,16-16v-3.72A104.35,104.35,0,0,0,232,112,8,8,0,0,0,224,104Zm-24.46,0H148.12a71.84,71.84,0,0,1,41.27-29.57A71.45,71.45,0,0,1,199.54,104ZM173.48,56.23q2.75,2.25,5.27,4.75a87.92,87.92,0,0,0-49.15,43H100.1A72.26,72.26,0,0,1,168,56C169.83,56,171.66,56.09,173.48,56.23ZM128,40a71.87,71.87,0,0,1,19,2.57A88.36,88.36,0,0,0,83.33,104H56.46A72.08,72.08,0,0,1,128,40Zm36.66,152A8,8,0,0,0,160,199.3V208H96v-8.7A8,8,0,0,0,91.34,192a88.29,88.29,0,0,1-51-72H215.63A88.29,88.29,0,0,1,164.66,192Z"/></svg></span><h3 class="h3">Питание без диет</h3><p>Выстраиваем рацион, который можно соблюдать без запретов.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5. About -->
+  <section class="slide about" id="about" data-slide>
+    <div class="wrap">
+      <div class="about-photo rise">
+        <img src="img/maria-outdoor.jpg" width="591" height="1150" alt="Мария Короткова на прогулке" loading="lazy">
+      </div>
+      <div class="about-copy">
+        <h2 class="h2 rise">Почему я</h2>
+        <p class="lead rise" style="--d:1">Я нутрициолог и эксперт в области питания. Работаю с причинами, а не с симптомами. Смотрю на то, что напрямую влияет на иммунный ответ:</p>
+        <ul class="focus rise" style="--d:2">
+          <li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z"/></svg>Воспаление</li>
+          <li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"/></svg>Дефициты</li>
+          <li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49c.57,15.92,5.21,32,13.79,47.85l-19.51,19.5a8,8,0,0,0,11.32,11.32l19.5-19.51C81,210.73,97.09,215.37,113,215.94q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07ZM153.75,189.5c-22.75,13.78-49.68,14-76.71.77l88.63-88.62a8,8,0,0,0-11.32-11.32L65.73,179c-13.19-27-13-54,.77-76.71,22.09-36.47,74.6-56.44,141.31-54.06C210.2,114.89,190.22,167.41,153.75,189.5Z"/></svg>Состояние кишечника</li>
+        </ul>
+        <p class="platform rise" style="--d:3"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M168,152a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,152Zm-8-40H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm56-64V216a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V48A16,16,0,0,1,56,32H92.26a47.92,47.92,0,0,1,71.48,0H200A16,16,0,0,1,216,48ZM96,64h64a32,32,0,0,0-64,0ZM200,48H173.25A47.93,47.93,0,0,1,176,64v8a8,8,0,0,1-8,8H88a8,8,0,0,1-8-8V64a47.93,47.93,0,0,1,2.75-16H56V216H200Z"/></svg><span>Веду сопровождение в цифровой платформе Biogenom, где у каждого клиента есть личная карта здоровья и пошаговый план.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Final call -->
+  <section class="slide final" id="contact" data-slide>
+    <div class="wrap">
+      <div class="panel rise">
+        <div class="panel-copy">
+          <h2 class="h2">Готовы разобраться?</h2>
+          <p class="lead">Напишите мне в Telegram. Я задам пару вопросов, чтобы понять, подходит ли вам формат, и отправлю ссылку для регистрации в Biogenom по моему коду.</p>
+        </div>
+        <div class="panel-act">
+          <a class="btn btn--light" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
+            <svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19Zm-61.14,36L78.15,126.35l-49.6-9.73ZM88,200V152.52l24.79,21.74Zm87.53,8L92.85,135.5l119-85.29Z"/></svg><span>Записаться на консультацию</span>
+          </a>
+          <p class="handle">Telegram: <a href="https://t.me/korotkova_masha" target="_blank" rel="noopener">@korotkova_masha</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Информация на сайте не является медицинской рекомендацией. Перед началом программы проконсультируйтесь с врачом. Результаты индивидуальны.</p>
+    <p>© <span id="year">2026</span> Мария Короткова</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Reveal on scroll: shows content in reading order as it enters the screen
+  var rise = document.querySelectorAll('.rise');
+  if (reduce || !('IntersectionObserver' in window)) {
+    rise.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+    rise.forEach(function(el){ io.observe(el); });
+  }
+
+  // Nav border and active slide dot
+  var nav = document.getElementById('nav');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('[data-slide]'));
+  var dots = Array.prototype.slice.call(document.querySelectorAll('.dots a'));
+  if ('IntersectionObserver' in window) {
+    var top = new IntersectionObserver(function(en){ nav.classList.toggle('scrolled', !en[0].isIntersecting); });
+    var sentinel = document.createElement('div');
+    sentinel.style.cssText = 'position:absolute;top:0;left:0;width:1px;height:24px;pointer-events:none';
+    document.body.prepend(sentinel); top.observe(sentinel);
+
+    var current = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        var i = slides.indexOf(e.target);
+        dots.forEach(function(d, k){ d.classList.toggle('on', k === i); });
+      });
+    }, { threshold: 0.55 });
+    slides.forEach(function(s){ current.observe(s); });
+  }
+
+  // Presentation keys: left/right arrows move between slides
+  function currentIndex(){
+    var y = window.scrollY + window.innerHeight * 0.4, idx = 0;
+    slides.forEach(function(s, i){ if (s.offsetTop <= y) idx = i; });
+    return idx;
+  }
+  document.addEventListener('keydown', function(e){
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!step) return;
+    var next = slides[Math.max(0, Math.min(slides.length - 1, currentIndex() + step))];
+    e.preventDefault();
+    next.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  });
+})();
+</script>
+</body>
+</html>

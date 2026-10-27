@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мария Короткова | Нутрициолог</title>
+<meta name="description" content="Нутрициолог Мария Короткова. Сопровождение в платформе Biogenom: детокс, противовоспалительный протокол, восполнение дефицитов, гормональная поддержка и питание без диет.">
+<meta name="theme-color" content="#f2f5f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a15" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Мария Короткова | Нутрициолог">
+<meta property="og:description" content="Устали болеть каждый сезон? Разберёмся, что происходит с вашим организмом. Бесплатная консультация.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/maria-studio.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231f4a3a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23a8283f'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/maria-studio.jpg">
+
+<style>
+@font-face{font-family:"Onest";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/onest-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Onest";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/onest-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* Palette: forest green as the base, one accent (berry, taken from the hair and blazer in the photos). */
+:root{
+  --bg:#f2f5f0;
+  --surface:#ffffff;
+  --sage-1:#e3ebe2;
+  --sage-2:#cddccd;
+  --berry-tint:#f4e2e6;
+  --ink:#17261f;
+  --muted:#4d5f56;
+  --line:#c9d6ca;
+  --green:#1f4a3a;
+  --panel:#183829;
+  --panel-ink:#eef3ec;
+  --panel-muted:#b7cbbd;
+  --accent:#a8283f;
+  --accent-hover:#8f2035;
+  --on-accent:#ffffff;
+  --shadow:0 18px 40px -22px rgba(23,56,41,.35);
+  --r-card:24px;
+  --r-img:28px;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1a15;
+    --surface:#172620;
+    --sage-1:#1b2c24;
+    --sage-2:#24392f;
+    --berry-tint:#2f1d24;
+    --ink:#e9f0ea;
+    --muted:#a3b5aa;
+    --line:#2b4136;
+    --green:#8fc3a8;
+    --panel:#1d3b2d;
+    --panel-ink:#eef3ec;
+    --panel-muted:#b7cbbd;
+    --accent:#c23a55;
+    --accent-hover:#d24a65;
+    --shadow:0 18px 40px -22px rgba(0,0,0,.7);
+  }
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (min-width:1024px) and (min-height:700px){
+  html{scroll-snap-type:y proximity}
+}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.ic{width:1.5em;height:1.5em;flex:none;display:block}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding-inline:clamp(20px,4vw,48px)}
+
+/* Slides */
+.slide{
+  min-height:100dvh;display:flex;align-items:center;
+  padding-block:clamp(88px,11vh,120px) clamp(48px,8vh,88px);
+  scroll-snap-align:start;scroll-margin-top:0;
+}
+.slide > .wrap{width:100%}
+
+/* Type */
+.eyebrow{font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.h1{font-size:clamp(2.5rem,5.1vw,4.6rem);font-weight:600;line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+.h2{font-size:clamp(2rem,3.9vw,3.4rem);font-weight:600;line-height:1.08;letter-spacing:-.028em;text-wrap:balance}
+.h3{font-size:1.25rem;font-weight:600;line-height:1.25;letter-spacing:-.01em}
+.lead{font-size:clamp(1.0625rem,1.5vw,1.3125rem);color:var(--muted);max-width:34em;text-wrap:pretty}
+.muted{color:var(--muted)}
+
+/* Button: pill, one label for one intent */
+.btn{
+  display:inline-flex;align-items:center;gap:.7em;white-space:nowrap;
+  background:var(--accent);color:var(--on-accent);text-decoration:none;
+  font-weight:600;font-size:1.0625rem;line-height:1;
+  padding:1.1em 1.6em;border-radius:999px;
+  box-shadow:0 14px 28px -14px color-mix(in srgb,var(--accent) 70%,transparent);
+  transition:transform .35s var(--ease),background-color .2s,box-shadow .35s var(--ease);
+}
+.btn:hover{background:var(--accent-hover);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn .ic{width:1.35em;height:1.35em}
+.btn .arrow{transition:transform .35s var(--ease)}
+.btn:hover .arrow{transform:translate(3px,-3px)}
+.btn--light{background:var(--panel-ink);color:var(--panel);box-shadow:0 14px 30px -16px rgba(0,0,0,.5)}
+.btn--light:hover{background:#fff}
+
+/* Nav */
+.nav{
+  position:fixed;inset:0 0 auto 0;height:68px;z-index:40;
+  display:flex;align-items:center;
+  background:color-mix(in srgb,var(--bg) 82%,transparent);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;transition:border-color .3s;
+}
+.nav.scrolled{border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.15}
+.brand b{font-size:1.0625rem;font-weight:600;letter-spacing:-.01em}
+.brand span{font-size:.8125rem;color:var(--muted)}
+.nav .btn{padding:.85em 1.25em;font-size:.9375rem;box-shadow:none}
+.nav .btn .ic--tg{display:none}
+
+/* Side dots (presentation navigation) */
+.dots{position:fixed;right:clamp(10px,1.6vw,26px);top:50%;transform:translateY(-50%);z-index:30;display:none;flex-direction:column;gap:6px}
+@media (min-width:1100px){.dots{display:flex}}
+.dots a{position:relative;display:block;width:28px;height:22px;text-decoration:none}
+.dots a::before{content:"";position:absolute;top:50%;right:8px;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--sage-2);transition:background-color .3s,transform .3s var(--ease)}
+.dots a.on::before{background:var(--accent);transform:scale(1.5)}
+.dots a:hover::before{background:var(--green)}
+.dots a span{
+  position:absolute;right:30px;top:50%;transform:translateY(-50%) translateX(6px);
+  background:var(--ink);color:var(--bg);font-size:.8125rem;line-height:1;white-space:nowrap;
+  padding:.5em .8em;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s var(--ease);
+}
+.dots a:hover span,.dots a:focus-visible span{opacity:1;transform:translateY(-50%)}
+
+/* 1. Hero */
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,80px);align-items:center}
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start;gap:clamp(18px,2.6vh,28px)}
+.hero-copy .lead{max-width:27em}
+.cta-row{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:6px}
+.cta-row small{font-size:.9375rem;color:var(--muted);max-width:26em;line-height:1.45}
+.hero-photo{position:relative;justify-self:end;width:min(100%,520px)}
+.hero-photo::before{
+  content:"";position:absolute;z-index:0;inset:8% -8% -6% 10%;
+  background:var(--sage-2);border-radius:var(--r-img);
+}
+.hero-photo img{
+  position:relative;z-index:1;width:100%;aspect-ratio:4/5;max-height:calc(100dvh - 170px);
+  object-fit:cover;object-position:50% 12%;border-radius:var(--r-img);
+  box-shadow:var(--shadow);
+}
+
+/* 2. Recognition */
+.know .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.know-head{display:flex;flex-direction:column;gap:28px}
+.verdict{
+  font-size:clamp(1.125rem,1.7vw,1.4rem);line-height:1.45;font-weight:500;
+  padding:1.25em 1.4em;border-radius:var(--r-card);background:var(--berry-tint);max-width:28em;text-wrap:pretty;
+}
+.verdict b{color:var(--accent);font-weight:600}
+.symptoms{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.symptoms li{display:flex;align-items:center;gap:22px;padding:clamp(20px,3.4vh,32px) 0;border-top:1px solid var(--line);font-size:clamp(1.125rem,1.9vw,1.5rem);line-height:1.35;font-weight:500;letter-spacing:-.01em}
+.symptoms li:last-child{border-bottom:1px solid var(--line)}
+.symptoms .badge{width:64px;height:64px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center;flex:none}
+.symptoms .badge .ic{width:30px;height:30px}
+
+/* 3. How it works: bento */
+.how .wrap{display:flex;flex-direction:column;gap:clamp(28px,5vh,52px)}
+.how-head{display:flex;flex-direction:column;gap:14px;max-width:34em}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(12px,1.6vw,20px)}
+.tile{
+  position:relative;border-radius:var(--r-card);padding:clamp(22px,2.6vw,34px);
+  display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:clamp(180px,26vh,250px);
+  transition:transform .45s var(--ease);
+}
+.tile:hover{transform:translateY(-4px)}
+.tile .num{font-size:clamp(2.6rem,4.4vw,4rem);font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--green);opacity:.9}
+.tile .ic-top{position:absolute;right:clamp(20px,2.4vw,30px);top:clamp(20px,2.4vw,30px);width:34px;height:34px;color:var(--green);opacity:.75}
+.tile p{color:var(--muted);margin-top:8px;max-width:30em}
+.tile--a{grid-column:span 2;background:var(--sage-1)}
+.tile--b{grid-column:span 4;background:var(--surface);box-shadow:var(--shadow)}
+.tile--c{grid-column:span 4;background:var(--sage-2)}
+.tile--d{grid-column:span 2;background:var(--berry-tint)}
+.tile--d .num,.tile--d .ic-top{color:var(--accent)}
+.how-note{display:flex;gap:14px;align-items:center;font-size:clamp(1.0625rem,1.5vw,1.25rem);font-weight:500;max-width:46em;text-wrap:pretty}
+.how-note .ic{width:28px;height:28px;color:var(--accent)}
+
+/* 4. Program: stairs */
+.program .wrap{display:flex;flex-direction:column;gap:clamp(36px,6vh,64px)}
+.program-head{display:flex;flex-direction:column;gap:14px;max-width:36em}
+.stairs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.4vw,18px);padding-bottom:clamp(0px,7vw,110px)}
+.stair{
+  background:var(--surface);border-radius:var(--r-card);padding:clamp(20px,2vw,28px);
+  display:flex;flex-direction:column;gap:16px;box-shadow:var(--shadow);
+  transition:transform .45s var(--ease);
+}
+.stair:nth-child(2){margin-top:clamp(0px,2.4vw,36px)}
+.stair:nth-child(3){margin-top:clamp(0px,4.8vw,72px)}
+.stair:nth-child(4){margin-top:clamp(0px,7.2vw,108px)}
+.stair:nth-child(5){margin-top:clamp(0px,9.6vw,144px);background:var(--green);color:var(--bg)}
+.stair .badge{width:52px;height:52px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center}
+.stair .badge .ic{width:26px;height:26px}
+.stair p{font-size:.9688rem;color:var(--muted);line-height:1.5}
+.stair:nth-child(5) p{color:color-mix(in srgb,var(--bg) 82%,transparent)}
+.stair:nth-child(5) .badge{background:color-mix(in srgb,var(--bg) 16%,transparent);color:var(--bg)}
+.stair:hover{transform:translateY(-5px)}
+
+/* 5. About */
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.about-photo img{
+  width:100%;max-width:470px;aspect-ratio:4/5;max-height:calc(100dvh - 190px);object-fit:cover;object-position:50% 38%;
+  border-radius:var(--r-img);box-shadow:var(--shadow);
+}
+.about-copy{display:flex;flex-direction:column;gap:clamp(18px,3vh,28px);max-width:36em}
+.focus{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.focus li{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.7em 1.15em .7em .9em;font-weight:500}
+.focus .ic{width:22px;height:22px;color:var(--green)}
+.platform{display:flex;gap:16px;padding:1.2em 1.4em;border-radius:var(--r-card);background:var(--sage-1)}
+.platform .ic{width:30px;height:30px;color:var(--green);margin-top:2px}
+
+/* 6. Final CTA */
+.final{padding-block:clamp(88px,11vh,120px) clamp(24px,4vh,40px)}
+.panel{
+  position:relative;overflow:hidden;
+  background:var(--panel);color:var(--panel-ink);border-radius:calc(var(--r-img) + 8px);
+  padding:clamp(36px,7vw,96px) clamp(24px,6vw,88px);
+  display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,72px);align-items:center;
+}
+.panel::after{
+  content:"";position:absolute;width:520px;height:520px;right:-140px;top:-180px;border-radius:50%;
+  background:color-mix(in srgb,var(--panel-ink) 7%,transparent);pointer-events:none;
+}
+.panel > *{position:relative;z-index:1}
+.panel-copy{display:flex;flex-direction:column;gap:22px}
+.panel .lead{color:var(--panel-muted)}
+.panel-act{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.handle{color:var(--panel-muted);font-size:.9688rem}
+.handle a{color:var(--panel-ink);text-underline-offset:4px}
+.footer{padding-block:28px 36px;font-size:.875rem;color:var(--muted)}
+.footer .wrap{display:flex;flex-direction:column;gap:10px}
+.footer p{max-width:60em;line-height:1.55}
+
+/* Motion: hierarchy on load, reveal on scroll */
+@media (prefers-reduced-motion:no-preference){
+  .rise{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0) * 90ms)}
+  .rise.in{opacity:1;transform:none}
+  .hero-photo.rise{transform:translateY(26px) scale(.98)}
+  .hero-photo.rise.in{transform:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn,.tile,.stair,.btn .arrow{transition:none}
+}
+
+/* Tablet and phone: every multi-column layout collapses to one column */
+@media (max-width:1023px){
+  .hero .wrap,.know .wrap,.about .wrap,.panel{grid-template-columns:1fr}
+  .slide{min-height:auto}
+  .hero{min-height:100dvh}
+  .hero-photo{justify-self:center;width:min(100%,420px)}
+  .hero-photo img{max-height:none}
+  .about-photo img{max-width:none;max-height:none}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .tile--a,.tile--b,.tile--c,.tile--d{grid-column:span 1}
+  .stairs{grid-template-columns:repeat(2,1fr);padding-bottom:0}
+  .stair:nth-child(n){margin-top:0}
+  .stair:nth-child(5){grid-column:1/-1}
+}
+@media (max-width:640px){
+  body{font-size:1rem}
+  .nav .btn span{display:none}
+  .nav .btn{padding:.8em;width:46px;height:46px;justify-content:center}
+  .nav .btn .ic--tg{display:block}
+  .nav .btn .arrow{display:none}
+  .btn{white-space:normal;text-align:left}
+  .hero-copy .btn{width:100%;justify-content:center;text-align:center}
+  .hero .slide,.slide{padding-block:84px 44px}
+  .hero{min-height:auto}
+  .bento,.stairs{grid-template-columns:1fr}
+  .tile{min-height:0}
+  .stair:nth-child(5){grid-column:auto}
+  .symptoms .badge{width:52px;height:52px}
+  .panel-act .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+
+<body>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Мария Короткова, на главный экран">
+      <b>Мария Короткова</b>
+      <span>Нутрициолог</span>
+    </a>
+    <a class="btn" href="https://t.me/korotkova_masha" target="_blank" rel="noopener" aria-label="Записаться на консультацию в Telegram">
+      <span>Записаться на консультацию</span>{{i:telegram-logo|ic--tg}}{{i:arrow-up-right|arrow}}
+    </a>
+  </div>
+</header>
+
+<nav class="dots" aria-label="Разделы страницы">
+  <a href="#top" class="on" aria-label="Начало"><span>Начало</span></a>
+  <a href="#know" aria-label="Знакомо?"><span>Знакомо?</span></a>
+  <a href="#how" aria-label="Как проходит сопровождение"><span>Как это работает</span></a>
+  <a href="#program" aria-label="Программа"><span>Программа</span></a>
+  <a href="#about" aria-label="Обо мне"><span>Обо мне</span></a>
+  <a href="#contact" aria-label="Связаться"><span>Связаться</span></a>
+</nav>
+
+<main>
+  <!-- 1. Cover -->
+  <section class="slide hero" id="top" data-slide>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow rise" style="--d:0">Нутрициолог Мария Короткова</p>
+        <h1 class="h1 rise" style="--d:1">Устали болеть каждый сезон?</h1>
+        <p class="lead rise" style="--d:2">Разберёмся, что происходит с вашим организмом. Сопровождение в Biogenom и питание без диет.</p>
+        <div class="cta-row rise" style="--d:3">
+          <a class="btn" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
+            <span>Записаться на бесплатную консультацию</span>{{i:arrow-up-right|arrow}}
+          </a>
+          <small>Это бесплатно. Вы ни к чему не обязываетесь: просто посмотрим, подходит ли вам формат.</small>
+        </div>
+      </div>
+      <div class="hero-photo rise" style="--d:2">
+        <img src="img/maria-studio.jpg" width="885" height="1280" alt="Мария Короткова, нутрициолог" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Recognition -->
+  <section class="slide know" id="know" data-slide>
+    <div class="wrap">
+      <div class="know-head">
+        <h2 class="h2 rise">Вам это знакомо?</h2>
+        <p class="verdict rise" style="--d:1">Это не «слабый иммунитет». Это <b>сигнал, что в организме есть сбой</b>, который добавками не закрыть.</p>
+      </div>
+      <ul class="symptoms">
+        <li class="rise" style="--d:1"><span class="badge">{{i:virus}}</span>Болею 3-4 раза в год, особенно в межсезонье</li>
+        <li class="rise" style="--d:2"><span class="badge">{{i:pill}}</span>Пью противовирусные и иммунные добавки, но всё равно болею</li>
+        <li class="rise" style="--d:3"><span class="badge">{{i:battery-low}}</span>После каждой простуды долго восстанавливаюсь: нет энергии, «туман в голове»</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. How it works -->
+  <section class="slide how" id="how" data-slide>
+    <div class="wrap">
+      <div class="how-head">
+        <h2 class="h2 rise">Как проходит сопровождение</h2>
+      </div>
+      <div class="bento">
+        <article class="tile tile--a rise" style="--d:0">
+          {{i:clipboard-text|ic-top}}
+          <span class="num">1</span>
+          <div><h3 class="h3">Регистрация в Biogenom</h3><p>Заполняете анкету о здоровье, это 15-20 минут.</p></div>
+        </article>
+        <article class="tile tile--b rise" style="--d:1">
+          {{i:chats-circle|ic-top}}
+          <span class="num">2</span>
+          <div><h3 class="h3">Бесплатная консультация со мной</h3><p>Разбираем вашу ситуацию и определяем, с чего начать.</p></div>
+        </article>
+        <article class="tile tile--c rise" style="--d:2">
+          {{i:path|ic-top}}
+          <span class="num">3</span>
+          <div><h3 class="h3">Поэтапная программа</h3><p>Детокс, противовоспалительный протокол, дефициты, гормональная поддержка, питание.</p></div>
+        </article>
+        <article class="tile tile--d rise" style="--d:3">
+          {{i:calendar-check|ic-top}}
+          <span class="num">4</span>
+          <div><h3 class="h3">Сопровождение в течение года</h3><p>Я вижу вашу карту в системе и корректирую план.</p></div>
+        </article>
+      </div>
+      <p class="how-note rise">{{i:check}}<span>Без диет и запретов. С постепенным снижением веса и с пониманием, что делать, чтобы простуды перестали быть нормой.</span></p>
+    </div>
+  </section>
+
+  <!-- 4. Program -->
+  <section class="slide program" id="program" data-slide>
+    <div class="wrap">
+      <div class="program-head">
+        <h2 class="h2 rise">Программа идёт по этапам</h2>
+        <p class="lead rise" style="--d:1">Каждый следующий этап опирается на предыдущий.</p>
+      </div>
+      <ol class="stairs">
+        <li class="stair rise" style="--d:0"><span class="badge">{{i:drop}}</span><h3 class="h3">Детокс</h3><p>Бережно снижаем нагрузку на организм.</p></li>
+        <li class="stair rise" style="--d:1"><span class="badge">{{i:fire}}</span><h3 class="h3">Противовоспалительный протокол</h3><p>Работаем с воспалением, которое влияет на иммунный ответ.</p></li>
+        <li class="stair rise" style="--d:2"><span class="badge">{{i:puzzle-piece}}</span><h3 class="h3">Восполнение дефицитов</h3><p>Находим, чего организму не хватает, и восполняем.</p></li>
+        <li class="stair rise" style="--d:3"><span class="badge">{{i:flower-lotus}}</span><h3 class="h3">Гормональная поддержка</h3><p>Поддерживаем гормональный баланс.</p></li>
+        <li class="stair rise" style="--d:4"><span class="badge">{{i:bowl-food}}</span><h3 class="h3">Питание без диет</h3><p>Выстраиваем рацион, который можно соблюдать без запретов.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5. About -->
+  <section class="slide about" id="about" data-slide>
+    <div class="wrap">
+      <div class="about-photo rise">
+        <img src="img/maria-outdoor.jpg" width="591" height="1150" alt="Мария Короткова на прогулке" loading="lazy">
+      </div>
+      <div class="about-copy">
+        <h2 class="h2 rise">Почему я</h2>
+        <p class="lead rise" style="--d:1">Я нутрициолог и эксперт в области питания. Работаю с причинами, а не с симптомами. Смотрю на то, что напрямую влияет на иммунный ответ:</p>
+        <ul class="focus rise" style="--d:2">
+          <li>{{i:fire}}Воспаление</li>
+          <li>{{i:puzzle-piece}}Дефициты</li>
+          <li>{{i:leaf}}Состояние кишечника</li>
+        </ul>
+        <p class="platform rise" style="--d:3">{{i:clipboard-text}}<span>Веду сопровождение в цифровой платформе Biogenom, где у каждого клиента есть личная карта здоровья и пошаговый план.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Final call -->
+  <section class="slide final" id="contact" data-slide>
+    <div class="wrap">
+      <div class="panel rise">
+        <div class="panel-copy">
+          <h2 class="h2">Готовы разобраться?</h2>
+          <p class="lead">Напишите мне в Telegram. Я задам пару вопросов, чтобы понять, подходит ли вам формат, и отправлю ссылку для регистрации в Biogenom по моему коду.</p>
+        </div>
+        <div class="panel-act">
+          <a class="btn btn--light" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
+            {{i:telegram-logo}}<span>Записаться на консультацию</span>
+          </a>
+          <p class="handle">Telegram: <a href="https://t.me/korotkova_masha" target="_blank" rel="noopener">@korotkova_masha</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Информация на сайте не является медицинской рекомендацией. Перед началом программы проконсультируйтесь с врачом. Результаты индивидуальны.</p>
+    <p>© <span id="year">2026</span> Мария Короткова</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Reveal on scroll: shows content in reading order as it enters the screen
+  var rise = document.querySelectorAll('.rise');
+  if (reduce || !('IntersectionObserver' in window)) {
+    rise.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+    rise.forEach(function(el){ io.observe(el); });
+  }
+
+  // Nav border and active slide dot
+  var nav = document.getElementById('nav');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('[data-slide]'));
+  var dots = Array.prototype.slice.call(document.querySelectorAll('.dots a'));
+  if ('IntersectionObserver' in window) {
+    var top = new IntersectionObserver(function(en){ nav.classList.toggle('scrolled', !en[0].isIntersecting); });
+    var sentinel = document.createElement('div');
+    sentinel.style.cssText = 'position:absolute;top:0;left:0;width:1px;height:24px;pointer-events:none';
+    document.body.prepend(sentinel); top.observe(sentinel);
+
+    var current = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        var i = slides.indexOf(e.target);
+        dots.forEach(function(d, k){ d.classList.toggle('on', k === i); });
+      });
+    }, { threshold: 0.55 });
+    slides.forEach(function(s){ current.observe(s); });
+  }
+
+  // Presentation keys: left/right arrows move between slides
+  function currentIndex(){
+    var y = window.scrollY + window.innerHeight * 0.4, idx = 0;
+    slides.forEach(function(s, i){ if (s.offsetTop <= y) idx = i; });
+    return idx;
+  }
+  document.addEventListener('keydown', function(e){
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!step) return;
+    var next = slides[Math.max(0, Math.min(slides.length - 1, currentIndex() + step))];
+    e.preventDefault();
+    next.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  });
+})();
+</script>
+</body>
+</html>
