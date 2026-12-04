@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Мария Короткова | Нутрициолог</title>
-<meta name="description" content="Нутрициолог Мария Короткова. Сопровождение в платформе Biogenom: детокс, противовоспалительный протокол, восполнение дефицитов, гормональная поддержка и питание без диет.">
+<title>Конструктор «Легкость 40+» | Мария Короткова</title>
+<meta name="description" content="Курс Марии Коротковой для женщин 40+: снижение веса без обвисаний, здоровый ЖКТ и прилив энергии без диет и запретов.">
 <meta name="theme-color" content="#f2f5f0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1a15" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="Мария Короткова | Нутрициолог">
-<meta property="og:description" content="Устали болеть каждый сезон? Разберёмся, что происходит с вашим организмом. Бесплатная консультация.">
+<meta property="og:title" content="Конструктор «Легкость 40+»">
+<meta property="og:description" content="Снижение веса без обвисаний, здоровый ЖКТ и прилив энергии после 40, без диет и запретов.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/maria-studio.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231f4a3a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23a8283f'/%3E%3C/svg%3E">
@@ -95,7 +95,7 @@ h1,h2,h3,p{margin:0}
 .lead{font-size:clamp(1.0625rem,1.5vw,1.3125rem);color:var(--muted);max-width:34em;text-wrap:pretty}
 .muted{color:var(--muted)}
 
-/* Button: pill, one label for one intent */
+/* Button: pill */
 .btn{
   display:inline-flex;align-items:center;gap:.7em;white-space:nowrap;
   background:var(--accent);color:var(--on-accent);text-decoration:none;
@@ -126,7 +126,7 @@ h1,h2,h3,p{margin:0}
 .brand b{font-size:1.0625rem;font-weight:600;letter-spacing:-.01em}
 .brand span{font-size:.8125rem;color:var(--muted)}
 .nav .btn{padding:.85em 1.25em;font-size:.9375rem;box-shadow:none}
-.nav .btn .ic--tg{display:none}
+.nav .btn .short{display:none}
 
 /* Side dots (presentation navigation) */
 .dots{position:fixed;right:clamp(10px,1.6vw,26px);top:50%;transform:translateY(-50%);z-index:30;display:none;flex-direction:column;gap:6px}
@@ -159,95 +159,118 @@ h1,h2,h3,p{margin:0}
   box-shadow:var(--shadow);
 }
 
-/* 2. Recognition */
-.know .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
-.know-head{display:flex;flex-direction:column;gap:28px}
+/* 2. Story */
+.story .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,96px);align-items:center}
+.story-quote{font-size:clamp(2rem,4.3vw,3.7rem);font-weight:600;line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+.story-quote em{font-style:normal;color:var(--accent)}
+.story-side{display:flex;flex-direction:column;gap:24px}
 .verdict{
   font-size:clamp(1.125rem,1.7vw,1.4rem);line-height:1.45;font-weight:500;
   padding:1.25em 1.4em;border-radius:var(--r-card);background:var(--berry-tint);max-width:28em;text-wrap:pretty;
 }
 .verdict b{color:var(--accent);font-weight:600}
-.symptoms{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
-.symptoms li{display:flex;align-items:center;gap:22px;padding:clamp(20px,3.4vh,32px) 0;border-top:1px solid var(--line);font-size:clamp(1.125rem,1.9vw,1.5rem);line-height:1.35;font-weight:500;letter-spacing:-.01em}
-.symptoms li:last-child{border-bottom:1px solid var(--line)}
-.symptoms .badge{width:64px;height:64px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center;flex:none}
-.symptoms .badge .ic{width:30px;height:30px}
 
-/* 3. How it works: bento */
-.how .wrap{display:flex;flex-direction:column;gap:clamp(28px,5vh,52px)}
-.how-head{display:flex;flex-direction:column;gap:14px;max-width:34em}
+/* 3. For whom */
+.know .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.checks li{display:flex;align-items:center;gap:20px;padding:clamp(16px,2.6vh,26px) 0;border-top:1px solid var(--line);font-size:clamp(1.0625rem,1.7vw,1.375rem);line-height:1.35;font-weight:500;letter-spacing:-.01em}
+.checks li:last-child{border-bottom:1px solid var(--line)}
+.badge{width:52px;height:52px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center;flex:none}
+.badge .ic{width:26px;height:26px}
+
+/* 4. Results: bento */
+.how .wrap{display:flex;flex-direction:column;gap:clamp(24px,4vh,44px)}
 .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(12px,1.6vw,20px)}
 .tile{
-  position:relative;border-radius:var(--r-card);padding:clamp(22px,2.6vw,34px);
-  display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:clamp(180px,26vh,250px);
+  position:relative;border-radius:var(--r-card);padding:clamp(20px,2.4vw,30px);
+  display:flex;flex-direction:column;justify-content:flex-end;gap:8px;min-height:clamp(130px,19vh,170px);
   transition:transform .45s var(--ease);
 }
 .tile:hover{transform:translateY(-4px)}
-.tile .num{font-size:clamp(2.6rem,4.4vw,4rem);font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--green);opacity:.9}
-.tile .ic-top{position:absolute;right:clamp(20px,2.4vw,30px);top:clamp(20px,2.4vw,30px);width:34px;height:34px;color:var(--green);opacity:.75}
-.tile p{color:var(--muted);margin-top:8px;max-width:30em}
-.tile--a{grid-column:span 2;background:var(--sage-1)}
-.tile--b{grid-column:span 4;background:var(--surface);box-shadow:var(--shadow)}
-.tile--c{grid-column:span 4;background:var(--sage-2)}
-.tile--d{grid-column:span 2;background:var(--berry-tint)}
-.tile--d .num,.tile--d .ic-top{color:var(--accent)}
-.how-note{display:flex;gap:14px;align-items:center;font-size:clamp(1.0625rem,1.5vw,1.25rem);font-weight:500;max-width:46em;text-wrap:pretty}
-.how-note .ic{width:28px;height:28px;color:var(--accent)}
+.tile .ic-top{position:absolute;right:clamp(18px,2.2vw,28px);top:clamp(18px,2.2vw,28px);width:34px;height:34px;color:var(--green);opacity:.75}
+.tile p{color:var(--muted);max-width:30em}
+.tile .big{font-size:clamp(1.75rem,3.2vw,2.75rem);font-weight:600;letter-spacing:-.03em;line-height:1.05;color:var(--green)}
+.t-a{grid-column:span 4;background:var(--sage-2)}
+.t-b{grid-column:span 2;background:var(--surface);box-shadow:var(--shadow)}
+.t-c{grid-column:span 2;background:var(--berry-tint)}
+.t-c .ic-top{color:var(--accent)}
+.t-d{grid-column:span 4;background:var(--sage-1)}
+.t-e{grid-column:span 3;background:var(--surface);box-shadow:var(--shadow)}
+.t-f{grid-column:span 3;background:var(--sage-2)}
 
-/* 4. Program: stairs */
-.program .wrap{display:flex;flex-direction:column;gap:clamp(36px,6vh,64px)}
-.program-head{display:flex;flex-direction:column;gap:14px;max-width:36em}
-.stairs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.4vw,18px);padding-bottom:clamp(0px,7vw,110px)}
-.stair{
-  background:var(--surface);border-radius:var(--r-card);padding:clamp(20px,2vw,28px);
-  display:flex;flex-direction:column;gap:16px;box-shadow:var(--shadow);
-  transition:transform .45s var(--ease);
+/* 5. Program: accordion */
+.program .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.program-side{display:flex;flex-direction:column;gap:28px}
+.bonus{display:flex;gap:16px;padding:1.2em 1.4em;border-radius:var(--r-card);background:var(--berry-tint);max-width:30em}
+.bonus .ic{width:30px;height:30px;color:var(--accent);margin-top:2px}
+.bonus b{display:block;font-weight:600}
+.mods{display:flex;flex-direction:column;gap:12px}
+.mod{background:var(--surface);border-radius:var(--r-card);box-shadow:var(--shadow);transition:background-color .3s}
+.mod summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;
+  padding:clamp(16px,2vw,22px) clamp(18px,2.2vw,28px);
 }
-.stair:nth-child(2){margin-top:clamp(0px,2.4vw,36px)}
-.stair:nth-child(3){margin-top:clamp(0px,4.8vw,72px)}
-.stair:nth-child(4){margin-top:clamp(0px,7.2vw,108px)}
-.stair:nth-child(5){margin-top:clamp(0px,9.6vw,144px);background:var(--green);color:var(--bg)}
-.stair .badge{width:52px;height:52px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center}
-.stair .badge .ic{width:26px;height:26px}
-.stair p{font-size:.9688rem;color:var(--muted);line-height:1.5}
-.stair:nth-child(5) p{color:color-mix(in srgb,var(--bg) 82%,transparent)}
-.stair:nth-child(5) .badge{background:color-mix(in srgb,var(--bg) 16%,transparent);color:var(--bg)}
-.stair:hover{transform:translateY(-5px)}
+.mod summary::-webkit-details-marker{display:none}
+.mod .n{font-size:.9rem;font-weight:600;color:var(--accent);min-width:4.6em}
+.mod .t{font-size:clamp(1.0625rem,1.5vw,1.25rem);font-weight:600;letter-spacing:-.01em;line-height:1.25;flex:1}
+.mod .caret{width:22px;height:22px;color:var(--green);transition:transform .4s var(--ease)}
+.mod[open] .caret{transform:rotate(180deg)}
+.mod .body{padding:0 clamp(18px,2.2vw,28px) clamp(18px,2.2vw,24px) calc(clamp(18px,2.2vw,28px) + 4.6em + 16px);color:var(--muted);text-wrap:pretty}
 
-/* 5. About */
-.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
-.about-photo img{
-  width:100%;max-width:470px;aspect-ratio:4/5;max-height:calc(100dvh - 190px);object-fit:cover;object-position:50% 38%;
-  border-radius:var(--r-img);box-shadow:var(--shadow);
-}
-.about-copy{display:flex;flex-direction:column;gap:clamp(18px,3vh,28px);max-width:36em}
-.focus{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
-.focus li{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.7em 1.15em .7em .9em;font-weight:500}
-.focus .ic{width:22px;height:22px;color:var(--green)}
-.platform{display:flex;gap:16px;padding:1.2em 1.4em;border-radius:var(--r-card);background:var(--sage-1)}
-.platform .ic{width:30px;height:30px;color:var(--green);margin-top:2px}
+/* 6. Learning */
+.learn .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.learn-head{display:flex;flex-direction:column;gap:20px}
+.stat{display:flex;align-items:baseline;gap:.25em;flex-wrap:wrap;color:var(--green)}
+.stat b{font-size:clamp(5rem,12vw,10rem);font-weight:600;letter-spacing:-.06em;line-height:.9}
+.stat span{font-size:clamp(1.5rem,3vw,2.4rem);font-weight:600;letter-spacing:-.02em}
+.learn-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.learn-list li{display:flex;gap:20px;padding:clamp(16px,2.6vh,26px) 0;border-top:1px solid var(--line)}
+.learn-list li:last-child{border-bottom:1px solid var(--line)}
+.learn-list p{color:var(--muted);margin-top:4px;text-wrap:pretty}
+.learn-list a{color:var(--accent);font-weight:500;text-underline-offset:3px}
 
-/* 6. Final CTA */
-.final{padding-block:clamp(88px,11vh,120px) clamp(24px,4vh,40px)}
+/* 7. Price + 8. Author */
 .panel{
   position:relative;overflow:hidden;
   background:var(--panel);color:var(--panel-ink);border-radius:calc(var(--r-img) + 8px);
-  padding:clamp(36px,7vw,96px) clamp(24px,6vw,88px);
-  display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,72px);align-items:center;
+  padding:clamp(36px,6vw,88px) clamp(24px,6vw,88px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center;
 }
 .panel::after{
   content:"";position:absolute;width:520px;height:520px;right:-140px;top:-180px;border-radius:50%;
   background:color-mix(in srgb,var(--panel-ink) 7%,transparent);pointer-events:none;
 }
 .panel > *{position:relative;z-index:1}
-.panel-copy{display:flex;flex-direction:column;gap:22px}
-.panel .lead{color:var(--panel-muted)}
+.panel-copy{display:flex;flex-direction:column;gap:24px}
+.prices{display:flex;align-items:center;gap:clamp(14px,2vw,28px);flex-wrap:wrap}
+.prices .old{font-size:clamp(1.5rem,2.6vw,2.2rem);font-weight:500;color:var(--panel-muted);text-decoration:line-through;text-decoration-thickness:2px}
+.prices .ic{width:32px;height:32px;color:var(--panel-muted)}
+.prices .new{font-size:clamp(3.5rem,8vw,6.5rem);font-weight:600;letter-spacing:-.05em;line-height:1}
 .panel-act{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
-.handle{color:var(--panel-muted);font-size:.9688rem}
-.handle a{color:var(--panel-ink);text-underline-offset:4px}
-.footer{padding-block:28px 36px;font-size:.875rem;color:var(--muted)}
-.footer .wrap{display:flex;flex-direction:column;gap:10px}
+.panel-act small{color:var(--panel-muted);font-size:.9375rem;line-height:1.5;max-width:26em}
+.panel-act small a{color:var(--panel-ink);text-underline-offset:3px}
+
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.about-photo img{
+  width:100%;max-width:470px;aspect-ratio:4/5;max-height:calc(100dvh - 190px);object-fit:cover;object-position:50% 38%;
+  border-radius:var(--r-img);box-shadow:var(--shadow);
+}
+.about-copy{display:flex;flex-direction:column;gap:clamp(16px,2.6vh,24px);max-width:38em}
+.about-copy p{color:var(--muted);text-wrap:pretty}
+.about-copy p.lead{color:var(--ink)}
+
+/* Footer */
+.footer{padding-block:32px 40px;font-size:.875rem;color:var(--muted)}
+.footer .wrap{display:flex;flex-direction:column;gap:14px}
 .footer p{max-width:60em;line-height:1.55}
+.docs{display:flex;flex-direction:column;border-top:1px solid var(--line);max-width:44em}
+.docs details{border-bottom:1px solid var(--line)}
+.docs summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:.8em 0}
+.docs summary::-webkit-details-marker{display:none}
+.docs summary .ic{width:16px;height:16px;transition:transform .3s var(--ease)}
+.docs details[open] summary .ic{transform:rotate(45deg)}
+.docs details p{padding:0 0 .9em 26px}
+.todo{background:var(--berry-tint);color:var(--accent);padding:.1em .4em;border-radius:6px;font-weight:500}
 
 /* Motion: hierarchy on load, reveal on scroll */
 @media (prefers-reduced-motion:no-preference){
@@ -258,38 +281,38 @@ h1,h2,h3,p{margin:0}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .btn,.tile,.stair,.btn .arrow{transition:none}
+  .btn,.tile,.btn .arrow,.mod .caret{transition:none}
 }
 
 /* Tablet and phone: every multi-column layout collapses to one column */
 @media (max-width:1023px){
-  .hero .wrap,.know .wrap,.about .wrap,.panel{grid-template-columns:1fr}
+  .hero .wrap,.story .wrap,.know .wrap,.program .wrap,.learn .wrap,.about .wrap,.panel{grid-template-columns:1fr}
   .slide{min-height:auto}
   .hero{min-height:100dvh}
   .hero-photo{justify-self:center;width:min(100%,420px)}
   .hero-photo img{max-height:none}
   .about-photo img{max-width:none;max-height:none}
   .bento{grid-template-columns:repeat(2,1fr)}
-  .tile--a,.tile--b,.tile--c,.tile--d{grid-column:span 1}
-  .stairs{grid-template-columns:repeat(2,1fr);padding-bottom:0}
-  .stair:nth-child(n){margin-top:0}
-  .stair:nth-child(5){grid-column:1/-1}
+  .bento .tile{grid-column:span 1}
+  .t-a,.t-d{grid-column:1/-1}
 }
 @media (max-width:640px){
   body{font-size:1rem}
-  .nav .btn span{display:none}
-  .nav .btn{padding:.8em;width:46px;height:46px;justify-content:center}
-  .nav .btn .ic--tg{display:block}
+  .nav .btn .long{display:none}
+  .nav .btn .short{display:inline}
   .nav .btn .arrow{display:none}
   .btn{white-space:normal;text-align:left}
-  .hero-copy .btn{width:100%;justify-content:center;text-align:center}
-  .hero .slide,.slide{padding-block:84px 44px}
+  .hero-copy .btn,.panel-act .btn{width:100%;justify-content:center;text-align:center}
+  .slide{padding-block:84px 44px}
   .hero{min-height:auto}
-  .bento,.stairs{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr}
+  .bento .tile,.t-a,.t-d{grid-column:auto}
   .tile{min-height:0}
-  .stair:nth-child(5){grid-column:auto}
-  .symptoms .badge{width:52px;height:52px}
-  .panel-act .btn{width:100%;justify-content:center}
+  .badge{width:44px;height:44px}
+  .mod summary{flex-wrap:wrap;gap:6px 12px}
+  .mod .n{min-width:0;width:100%}
+  .mod .caret{order:3}
+  .mod .body{padding-left:clamp(18px,2.2vw,28px)}
 }
 </style>
 </head>
@@ -299,21 +322,24 @@ h1,h2,h3,p{margin:0}
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Мария Короткова, на главный экран">
       <b>Мария Короткова</b>
-      <span>Нутрициолог</span>
+      <span>Клинический нутрициолог</span>
     </a>
-    <a class="btn" href="https://t.me/korotkova_masha" target="_blank" rel="noopener" aria-label="Записаться на консультацию в Telegram">
-      <span>Записаться на консультацию</span><svg class="ic ic--tg" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19Zm-61.14,36L78.15,126.35l-49.6-9.73ZM88,200V152.52l24.79,21.74Zm87.53,8L92.85,135.5l119-85.29Z"/></svg><svg class="ic arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+    <!-- Payment links: set PAY_URL in build.py -->
+    <a class="btn" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
+      <span class="long">Забрать курс за 990&nbsp;₽</span><span class="short">Курс 990&nbsp;₽</span><svg class="ic arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
     </a>
   </div>
 </header>
 
 <nav class="dots" aria-label="Разделы страницы">
   <a href="#top" class="on" aria-label="Начало"><span>Начало</span></a>
-  <a href="#know" aria-label="Знакомо?"><span>Знакомо?</span></a>
-  <a href="#how" aria-label="Как проходит сопровождение"><span>Как это работает</span></a>
+  <a href="#story" aria-label="Моя история"><span>Моя история</span></a>
+  <a href="#for" aria-label="Для кого курс"><span>Для кого</span></a>
+  <a href="#results" aria-label="Результаты"><span>Результаты</span></a>
   <a href="#program" aria-label="Программа"><span>Программа</span></a>
-  <a href="#about" aria-label="Обо мне"><span>Обо мне</span></a>
-  <a href="#contact" aria-label="Связаться"><span>Связаться</span></a>
+  <a href="#learning" aria-label="Как проходит обучение"><span>Обучение</span></a>
+  <a href="#price" aria-label="Стоимость"><span>Стоимость</span></a>
+  <a href="#about" aria-label="Об авторе"><span>Об авторе</span></a>
 </nav>
 
 <main>
@@ -321,119 +347,135 @@ h1,h2,h3,p{margin:0}
   <section class="slide hero" id="top" data-slide>
     <div class="wrap">
       <div class="hero-copy">
-        <p class="eyebrow rise" style="--d:0">Нутрициолог Мария Короткова</p>
-        <h1 class="h1 rise" style="--d:1">Устали болеть каждый сезон?</h1>
-        <p class="lead rise" style="--d:2">Разберёмся, что происходит с вашим организмом. Сопровождение в Biogenom и питание без диет.</p>
+        <p class="eyebrow rise" style="--d:0">Курс для женщин 40+</p>
+        <h1 class="h1 rise" style="--d:1">Конструктор «Легкость 40+»</h1>
+        <p class="lead rise" style="--d:2">Снижение веса без обвисаний, здоровый ЖКТ и прилив энергии после 40, без диет и запретов.</p>
         <div class="cta-row rise" style="--d:3">
           <a class="btn" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
-            <span>Записаться на бесплатную консультацию</span><svg class="ic arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+            <span>Забрать курс за 990&nbsp;₽</span><svg class="ic arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
           </a>
-          <small>Это бесплатно. Вы ни к чему не обязываетесь: просто посмотрим, подходит ли вам формат.</small>
+          <small>Спецпредложение для первых 20 участниц вместо 1&nbsp;900&nbsp;₽.</small>
         </div>
       </div>
       <div class="hero-photo rise" style="--d:2">
-        <img src="img/maria-studio.jpg" width="885" height="1280" alt="Мария Короткова, нутрициолог" fetchpriority="high">
+        <img src="img/maria-studio.jpg" width="885" height="1280" alt="Мария Короткова, клинический нутрициолог" fetchpriority="high">
       </div>
     </div>
   </section>
 
-  <!-- 2. Recognition -->
-  <section class="slide know" id="know" data-slide>
+  <!-- 2. Story / hook -->
+  <section class="slide story" id="story" data-slide>
     <div class="wrap">
-      <div class="know-head">
-        <h2 class="h2 rise">Вам это знакомо?</h2>
-        <p class="verdict rise" style="--d:1">Это не «слабый иммунитет». Это <b>сигнал, что в организме есть сбой</b>, который добавками не закрыть.</p>
+      <h2 class="story-quote rise">Я похудела в 52 года и <em>влезла в платье 20&#8209;летней давности.</em></h2>
+      <div class="story-side">
+        <p class="lead rise" style="--d:1">Секрет не в голодовках, а в правильном конструкторе продуктов.</p>
+        <p class="verdict rise" style="--d:2">За месяц по моим рекомендациям вы сбросите <b>4-6&nbsp;кг</b> и влезете в любимое платье к Новому году!</p>
       </div>
-      <ul class="symptoms">
-        <li class="rise" style="--d:1"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M136,108a28,28,0,1,0-28,28A28,28,0,0,0,136,108Zm-28,12a12,12,0,1,1,12-12A12,12,0,0,1,108,120Zm68-8a16,16,0,1,1-16,16A16,16,0,0,1,176,112Zm-32,64a16,16,0,1,1-16-16A16,16,0,0,1,144,176Zm96-56H223.66a95.52,95.52,0,0,0-22.39-53.95l12.39-12.39a8,8,0,0,0-11.32-11.32L190,54.73A95.52,95.52,0,0,0,136,32.34V16a8,8,0,0,0-16,0V32.34A95.52,95.52,0,0,0,66.05,54.73L53.66,42.34A8,8,0,0,0,42.34,53.66L54.73,66.05a95.52,95.52,0,0,0-22.39,54H16a8,8,0,0,0,0,16H32.34A95.52,95.52,0,0,0,54.73,190L42.34,202.34a8,8,0,0,0,11.32,11.32l12.39-12.39a95.52,95.52,0,0,0,54,22.39V240a8,8,0,0,0,16,0V223.66A95.52,95.52,0,0,0,190,201.27l12.39,12.39a8,8,0,0,0,11.32-11.32L201.27,190A95.52,95.52,0,0,0,223.66,136H240a8,8,0,0,0,0-16ZM128,208a80,80,0,1,1,80-80A80.09,80.09,0,0,1,128,208Z"/></svg></span>Болею 3-4 раза в год, особенно в межсезонье</li>
-        <li class="rise" style="--d:2"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216.42,39.6a53.26,53.26,0,0,0-75.32,0L39.6,141.09a53.26,53.26,0,0,0,75.32,75.31h0L216.43,114.91A53.31,53.31,0,0,0,216.42,39.6ZM103.61,205.09h0a37.26,37.26,0,0,1-52.7-52.69L96,107.31,148.7,160ZM205.11,103.6,160,148.69,107.32,96l45.1-45.09a37.26,37.26,0,0,1,52.69,52.69ZM189.68,82.34a8,8,0,0,1,0,11.32l-24,24a8,8,0,1,1-11.31-11.32l24-24A8,8,0,0,1,189.68,82.34Z"/></svg></span>Пью противовирусные и иммунные добавки, но всё равно болею</li>
-        <li class="rise" style="--d:3"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,56H32A24,24,0,0,0,8,80v96a24,24,0,0,0,24,24H200a24,24,0,0,0,24-24V80A24,24,0,0,0,200,56Zm8,120a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H200a8,8,0,0,1,8,8ZM64,96v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Zm192,0v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Z"/></svg></span>После каждой простуды долго восстанавливаюсь: нет энергии, «туман в голове»</li>
+    </div>
+  </section>
+
+  <!-- 3. For whom -->
+  <section class="slide know" id="for" data-slide>
+    <div class="wrap">
+      <h2 class="h2 rise">Для кого этот курс</h2>
+      <ul class="checks">
+        <li class="rise" style="--d:0"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span>Вам 40, 50+, и старые методы похудения перестали работать</li>
+        <li class="rise" style="--d:1"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span>Вы устали от жёстких диет и срывов</li>
+        <li class="rise" style="--d:2"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span>Вы хотите сбросить 4-6&nbsp;кг за месяц и влезть в любимое платье к празднику</li>
+        <li class="rise" style="--d:3"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span>Вы боитесь, что кожа обвиснет, а лицо потеряет свежесть</li>
+        <li class="rise" style="--d:4"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></span>Вас беспокоит тяжесть в животе, вздутие и упадок сил</li>
       </ul>
     </div>
   </section>
 
-  <!-- 3. How it works -->
-  <section class="slide how" id="how" data-slide>
+  <!-- 4. Results -->
+  <section class="slide how" id="results" data-slide>
     <div class="wrap">
-      <div class="how-head">
-        <h2 class="h2 rise">Как проходит сопровождение</h2>
-      </div>
+      <h2 class="h2 rise">Чем поможет курс</h2>
       <div class="bento">
-        <article class="tile tile--a rise" style="--d:0">
-          <svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M168,152a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,152Zm-8-40H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm56-64V216a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V48A16,16,0,0,1,56,32H92.26a47.92,47.92,0,0,1,71.48,0H200A16,16,0,0,1,216,48ZM96,64h64a32,32,0,0,0-64,0ZM200,48H173.25A47.93,47.93,0,0,1,176,64v8a8,8,0,0,1-8,8H88a8,8,0,0,1-8-8V64a47.93,47.93,0,0,1,2.75-16H56V216H200Z"/></svg>
-          <span class="num">1</span>
-          <div><h3 class="h3">Регистрация в Biogenom</h3><p>Заполняете анкету о здоровье, это 15-20 минут.</p></div>
-        </article>
-        <article class="tile tile--b rise" style="--d:1">
-          <svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.07,186.76a80,80,0,0,0-62.5-114.17A80,80,0,1,0,23.93,138.76l-7.27,24.71a16,16,0,0,0,19.87,19.87l24.71-7.27a80.39,80.39,0,0,0,25.18,7.35,80,80,0,0,0,108.34,40.65l24.71,7.27a16,16,0,0,0,19.87-19.86ZM62,159.5a8.28,8.28,0,0,0-2.26.32L32,168l8.17-27.76a8,8,0,0,0-.63-6,64,64,0,1,1,26.26,26.26A8,8,0,0,0,62,159.5Zm153.79,28.73L224,216l-27.76-8.17a8,8,0,0,0-6,.63,64.05,64.05,0,0,1-85.87-24.88A79.93,79.93,0,0,0,174.7,89.71a64,64,0,0,1,41.75,92.48A8,8,0,0,0,215.82,188.23Z"/></svg>
-          <span class="num">2</span>
-          <div><h3 class="h3">Бесплатная консультация со мной</h3><p>Разбираем вашу ситуацию и определяем, с чего начать.</p></div>
-        </article>
-        <article class="tile tile--c rise" style="--d:2">
-          <svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,168a32.06,32.06,0,0,0-31,24H72a32,32,0,0,1,0-64h96a40,40,0,0,0,0-80H72a8,8,0,0,0,0,16h96a24,24,0,0,1,0,48H72a48,48,0,0,0,0,96h97a32,32,0,1,0,31-40Zm0,48a16,16,0,1,1,16-16A16,16,0,0,1,200,216Z"/></svg>
-          <span class="num">3</span>
-          <div><h3 class="h3">Поэтапная программа</h3><p>Детокс, противовоспалительный протокол, дефициты, гормональная поддержка, питание.</p></div>
-        </article>
-        <article class="tile tile--d rise" style="--d:3">
-          <svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-38.34-85.66a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L116,164.69l42.34-42.35A8,8,0,0,1,169.66,122.34Z"/></svg>
-          <span class="num">4</span>
-          <div><h3 class="h3">Сопровождение в течение года</h3><p>Я вижу вашу карту в системе и корректирую план.</p></div>
-        </article>
+        <article class="tile t-a rise" style="--d:0"><svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M239.43,133l-32-80h0a8,8,0,0,0-9.16-4.84L136,62V40a8,8,0,0,0-16,0V65.58L54.26,80.19A8,8,0,0,0,48.57,85h0v.06L16.57,165a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32a7.92,7.92,0,0,0-.57-3L66.92,93.77,120,82V208H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16H136V78.42L187,67.1,160.57,133a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32A7.92,7.92,0,0,0,239.43,133ZM56,184c-7.53,0-22.76-3.61-23.93-14.64L56,109.54l23.93,59.82C78.76,180.39,63.53,184,56,184Zm144-32c-7.53,0-22.76-3.61-23.93-14.64L200,77.54l23.93,59.82C222.76,148.39,207.53,152,200,152Z"/></svg><h3 class="big">Минус 4-6&nbsp;кг за месяц</h3><p>И любимое платье снова сидит идеально.</p></article>
+        <article class="tile t-b rise" style="--d:1"><svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm0,72c0,37.07-13.66,67.16-40.6,89.42A129.3,129.3,0,0,1,128,223.62a128.25,128.25,0,0,1-38.92-21.81C61.82,179.51,48,149.3,48,112l0-56,160,0ZM82.34,141.66a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32l-56,56a8,8,0,0,1-11.32,0Z"/></svg><h3 class="h3">Вес не вернётся</h3><p>Вы измените сам подход к питанию.</p></article>
+        <article class="tile t-c rise" style="--d:2"><svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z"/></svg><h3 class="h3">Вы будете выглядеть моложе</h3><p>Сияющая кожа, свежий вид, без отёков.</p></article>
+        <article class="tile t-d rise" style="--d:3"><svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M248,120h-8V88a16,16,0,0,0-16-16H208V64a16,16,0,0,0-16-16H168a16,16,0,0,0-16,16v56H104V64A16,16,0,0,0,88,48H64A16,16,0,0,0,48,64v8H32A16,16,0,0,0,16,88v32H8a8,8,0,0,0,0,16h8v32a16,16,0,0,0,16,16H48v8a16,16,0,0,0,16,16H88a16,16,0,0,0,16-16V136h48v56a16,16,0,0,0,16,16h24a16,16,0,0,0,16-16v-8h16a16,16,0,0,0,16-16V136h8a8,8,0,0,0,0-16ZM32,168V88H48v80Zm56,24H64V64H88V192Zm104,0H168V64h24V175.82c0,.06,0,.12,0,.18s0,.12,0,.18V192Zm32-24H208V88h16Z"/></svg><h3 class="big">Красивое тело без обвисаний</h3><p>Питание сохранит мышцы и упругость.</p></article>
+        <article class="tile t-e rise" style="--d:4"><svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49c.57,15.92,5.21,32,13.79,47.85l-19.51,19.5a8,8,0,0,0,11.32,11.32l19.5-19.51C81,210.73,97.09,215.37,113,215.94q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07ZM153.75,189.5c-22.75,13.78-49.68,14-76.71.77l88.63-88.62a8,8,0,0,0-11.32-11.32L65.73,179c-13.19-27-13-54,.77-76.71,22.09-36.47,74.6-56.44,141.31-54.06C210.2,114.89,190.22,167.41,153.75,189.5Z"/></svg><h3 class="h3">Здоровый ЖКТ</h3><p>Забудете про вздутие и тяжесть.</p></article>
+        <article class="tile t-f rise" style="--d:5"><svg class="ic ic-top" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M215.79,118.17a8,8,0,0,0-5-5.66L153.18,90.9l14.66-73.33a8,8,0,0,0-13.69-7l-112,120a8,8,0,0,0,3,13l57.63,21.61L88.16,238.43a8,8,0,0,0,13.69,7l112-120A8,8,0,0,0,215.79,118.17ZM109.37,214l10.47-52.38a8,8,0,0,0-5-9.06L62,132.71l84.62-90.66L136.16,94.43a8,8,0,0,0,5,9.06l52.8,19.8Z"/></svg><h3 class="h3">Постоянный прилив энергии</h3><p>И лёгкое пробуждение по утрам.</p></article>
       </div>
-      <p class="how-note rise"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Без диет и запретов. С постепенным снижением веса и с пониманием, что делать, чтобы простуды перестали быть нормой.</span></p>
     </div>
   </section>
 
-  <!-- 4. Program -->
+  <!-- 5. Program -->
   <section class="slide program" id="program" data-slide>
     <div class="wrap">
-      <div class="program-head">
-        <h2 class="h2 rise">Программа идёт по этапам</h2>
-        <p class="lead rise" style="--d:1">Каждый следующий этап опирается на предыдущий.</p>
+      <div class="program-side">
+        <h2 class="h2 rise">Программа курса</h2>
+        <p class="bonus rise" style="--d:1"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,72H180.92c.39-.33.79-.65,1.17-1A29.53,29.53,0,0,0,192,49.57,32.62,32.62,0,0,0,158.44,16,29.53,29.53,0,0,0,137,25.91a54.94,54.94,0,0,0-9,14.48,54.94,54.94,0,0,0-9-14.48A29.53,29.53,0,0,0,97.56,16,32.62,32.62,0,0,0,64,49.57,29.53,29.53,0,0,0,73.91,71c.38.33.78.65,1.17,1H40A16,16,0,0,0,24,88v32a16,16,0,0,0,16,16v64a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V136a16,16,0,0,0,16-16V88A16,16,0,0,0,216,72ZM149,36.51a13.69,13.69,0,0,1,10-4.5h.49A16.62,16.62,0,0,1,176,49.08a13.69,13.69,0,0,1-4.5,10c-9.49,8.4-25.24,11.36-35,12.4C137.7,60.89,141,45.5,149,36.51Zm-64.09.36A16.63,16.63,0,0,1,96.59,32h.49a13.69,13.69,0,0,1,10,4.5c8.39,9.48,11.35,25.2,12.39,34.92-9.72-1-25.44-4-34.92-12.39a13.69,13.69,0,0,1-4.5-10A16.6,16.6,0,0,1,84.87,36.87ZM40,88h80v32H40Zm16,48h64v64H56Zm144,64H136V136h64Zm16-80H136V88h80v32Z"/></svg><span><b>Бонус</b>Интерактивная рабочая тетрадь с заданиями для отслеживания прогресса.</span></p>
       </div>
-      <ol class="stairs">
-        <li class="stair rise" style="--d:0"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Zm55.89-62.66a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z"/></svg></span><h3 class="h3">Детокс</h3><p>Бережно снижаем нагрузку на организм.</p></li>
-        <li class="stair rise" style="--d:1"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z"/></svg></span><h3 class="h3">Противовоспалительный протокол</h3><p>Работаем с воспалением, которое влияет на иммунный ответ.</p></li>
-        <li class="stair rise" style="--d:2"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"/></svg></span><h3 class="h3">Восполнение дефицитов</h3><p>Находим, чего организму не хватает, и восполняем.</p></li>
-        <li class="stair rise" style="--d:3"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M245.83,121.63a15.53,15.53,0,0,0-9.52-7.33,73.51,73.51,0,0,0-22.17-2.22c4-19.85,1-35.55-2.06-44.86a16.15,16.15,0,0,0-18.79-10.88,85.53,85.53,0,0,0-28.55,12.12,94.58,94.58,0,0,0-27.11-33.25,16.05,16.05,0,0,0-19.26,0A94.48,94.48,0,0,0,91.26,68.46,85.53,85.53,0,0,0,62.71,56.34,16.15,16.15,0,0,0,43.92,67.22c-3,9.31-6,25-2.06,44.86a73.51,73.51,0,0,0-22.17,2.22,15.53,15.53,0,0,0-9.52,7.33,16,16,0,0,0-1.6,12.27c3.39,12.57,13.8,36.48,45.33,55.32S113.13,208,128.05,208s42.67,0,74-18.78c31.53-18.84,41.94-42.75,45.33-55.32A16,16,0,0,0,245.83,121.63ZM59.14,72.14a.2.2,0,0,1,.23-.15A70.43,70.43,0,0,1,85.18,83.66,118.65,118.65,0,0,0,80,119.17c0,18.74,3.77,34,9.11,46.28A123.59,123.59,0,0,1,69.57,140C51.55,108.62,55.3,84,59.14,72.14Zm3,103.35C35.47,159.57,26.82,140.05,24,129.7a59.82,59.82,0,0,1,22.5-1.17,129.08,129.08,0,0,0,9.15,19.41,142.28,142.28,0,0,0,34,39.56A114.92,114.92,0,0,1,62.1,175.49ZM128,190.4c-9.33-6.94-32-28.23-32-71.23C96,76.7,118.38,55.24,128,48c9.62,7.26,32,28.72,32,71.19C160,162.17,137.33,183.46,128,190.4ZM170.82,83.66A70.43,70.43,0,0,1,196.63,72a.2.2,0,0,1,.23.15C200.7,84,204.45,108.62,186.43,140a123.32,123.32,0,0,1-19.54,25.48c5.34-12.26,9.11-27.54,9.11-46.28A118.65,118.65,0,0,0,170.82,83.66ZM232,129.72c-2.77,10.25-11.4,29.81-38.09,45.77a114.92,114.92,0,0,1-27.55,12,142.28,142.28,0,0,0,34-39.56,129.08,129.08,0,0,0,9.15-19.41A59.69,59.69,0,0,1,232,129.71Z"/></svg></span><h3 class="h3">Гормональная поддержка</h3><p>Поддерживаем гормональный баланс.</p></li>
-        <li class="stair rise" style="--d:4"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,104h-8.37a88,88,0,0,0-175.26,0H32a8,8,0,0,0-8,8,104.35,104.35,0,0,0,56,92.28V208a16,16,0,0,0,16,16h64a16,16,0,0,0,16-16v-3.72A104.35,104.35,0,0,0,232,112,8,8,0,0,0,224,104Zm-24.46,0H148.12a71.84,71.84,0,0,1,41.27-29.57A71.45,71.45,0,0,1,199.54,104ZM173.48,56.23q2.75,2.25,5.27,4.75a87.92,87.92,0,0,0-49.15,43H100.1A72.26,72.26,0,0,1,168,56C169.83,56,171.66,56.09,173.48,56.23ZM128,40a71.87,71.87,0,0,1,19,2.57A88.36,88.36,0,0,0,83.33,104H56.46A72.08,72.08,0,0,1,128,40Zm36.66,152A8,8,0,0,0,160,199.3V208H96v-8.7A8,8,0,0,0,91.34,192a88.29,88.29,0,0,1-51-72H215.63A88.29,88.29,0,0,1,164.66,192Z"/></svg></span><h3 class="h3">Питание без диет</h3><p>Выстраиваем рацион, который можно соблюдать без запретов.</p></li>
-      </ol>
+      <div class="mods">
+        <details class="mod rise" style="--d:0" open>
+          <summary><span class="n">Модуль 1</span><span class="t">Основы стройности 40+</span><svg class="ic caret" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <p class="body">ГИ и ИИ простыми словами. Три кита: вода, интервалы между едой, режим. Стоп-продукты, которые убираем навсегда.</p>
+        </details>
+        <details class="mod rise" style="--d:1">
+          <summary><span class="n">Модуль 2</span><span class="t">Как работать с крупами, мясом и овощами</span><svg class="ic caret" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <p class="body">Формула идеальной тарелки и порядок еды. Как подготовить продукты перед готовкой, чтобы еда не вызывала тяжести и правильно усваивалась.</p>
+        </details>
+        <details class="mod rise" style="--d:2">
+          <summary><span class="n">Модуль 3</span><span class="t">Нормы БЖУ и разбор продуктов</span><svg class="ic caret" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <p class="body">Нормы белков, жиров и углеводов для женщин 40+. Польза и вред жиров, фастфуда, молочных продуктов и фруктов. Вред глютена и выпечки. Плюс готовые рационы на 2 недели, чтобы не думать, что готовить.</p>
+        </details>
+        <details class="mod rise" style="--d:3">
+          <summary><span class="n">Модуль 4</span><span class="t">План на 3-4 недели до праздника</span><svg class="ic caret" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></svg></summary>
+          <p class="body">Пошаговый календарь действий на каждый день. Как пройти новогодние застолья без срывов и не набрать вес.</p>
+        </details>
+      </div>
     </div>
   </section>
 
-  <!-- 5. About -->
+  <!-- 6. How learning goes -->
+  <section class="slide learn" id="learning" data-slide>
+    <div class="wrap">
+      <div class="learn-head">
+        <h2 class="h2 rise">Как проходит обучение</h2>
+        <div class="stat rise" style="--d:1"><b>6</b><span>месяцев доступа</span></div>
+        <p class="lead rise" style="--d:2">Достаточно, чтобы внедрить систему и закрепить результат.</p>
+      </div>
+      <ul class="learn-list">
+        <li class="rise" style="--d:0"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19Zm-61.14,36L78.15,126.35l-49.6-9.73ZM88,200V152.52l24.79,21.74Zm87.53,8L92.85,135.5l119-85.29Z"/></svg></span><div><h3 class="h3">Формат</h3><p>Закрытый Telegram-канал.</p></div></li>
+        <li class="rise" style="--d:1"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M251.77,73a8,8,0,0,0-8.21.39L208,97.05V72a16,16,0,0,0-16-16H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V159l35.56,23.71A8,8,0,0,0,248,184a8,8,0,0,0,8-8V80A8,8,0,0,0,251.77,73ZM192,184H32V72H192V184Zm48-22.95-32-21.33V116.28L240,95Z"/></svg></span><div><h3 class="h3">Материалы</h3><p>Видео-уроки, PDF-шпаргалки, рационы и рабочая тетрадь.</p></div></li>
+        <li class="rise" style="--d:2"><span class="badge"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M168,112a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,112Zm-8,24H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm72-8A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-16,0A88,88,0,1,0,51.81,172.06a8,8,0,0,1,.66,6.54L40,216,77.4,203.53a7.85,7.85,0,0,1,2.53-.42,8,8,0,0,1,4,1.08A88,88,0,0,0,216,128Z"/></svg></span><div><h3 class="h3">Поддержка</h3><p>Под каждым уроком ссылка на мой личный Telegram (<a href="https://t.me/korotkova_masha" target="_blank" rel="noopener">@korotkova_masha</a>), куда можно написать вопросы по материалам курса. Для индивидуального сопровождения предусмотрен расширенный формат, подробности узнаете во время прохождения курса.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. Price -->
+  <section class="slide" id="price" data-slide>
+    <div class="wrap">
+      <div class="panel rise">
+        <div class="panel-copy">
+          <h2 class="h2">Спецпредложение для первых 20 участниц</h2>
+          <div class="prices"><span class="old">1&nbsp;900&nbsp;₽</span><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg><span class="new">990&nbsp;₽</span></div>
+        </div>
+        <div class="panel-act">
+          <a class="btn btn--light" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
+            <span>Оплатить 990&nbsp;₽ и влезть в любимое платье</span><svg class="ic arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></svg>
+          </a>
+          <small>Нажимая кнопку, вы соглашаетесь с условиями <a href="#offer" data-open="offer">оферты</a>.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Author -->
   <section class="slide about" id="about" data-slide>
     <div class="wrap">
       <div class="about-photo rise">
         <img src="img/maria-outdoor.jpg" width="591" height="1150" alt="Мария Короткова на прогулке" loading="lazy">
       </div>
       <div class="about-copy">
-        <h2 class="h2 rise">Почему я</h2>
-        <p class="lead rise" style="--d:1">Я нутрициолог и эксперт в области питания. Работаю с причинами, а не с симптомами. Смотрю на то, что напрямую влияет на иммунный ответ:</p>
-        <ul class="focus rise" style="--d:2">
-          <li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z"/></svg>Воспаление</li>
-          <li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.11,36.11,0,0,0-11.36-26.24,36,36,0,0,0-60.55,23.62,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,35.68,35.68,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z"/></svg>Дефициты</li>
-          <li><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49c.57,15.92,5.21,32,13.79,47.85l-19.51,19.5a8,8,0,0,0,11.32,11.32l19.5-19.51C81,210.73,97.09,215.37,113,215.94q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07ZM153.75,189.5c-22.75,13.78-49.68,14-76.71.77l88.63-88.62a8,8,0,0,0-11.32-11.32L65.73,179c-13.19-27-13-54,.77-76.71,22.09-36.47,74.6-56.44,141.31-54.06C210.2,114.89,190.22,167.41,153.75,189.5Z"/></svg>Состояние кишечника</li>
-        </ul>
-        <p class="platform rise" style="--d:3"><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M168,152a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,152Zm-8-40H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16Zm56-64V216a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V48A16,16,0,0,1,56,32H92.26a47.92,47.92,0,0,1,71.48,0H200A16,16,0,0,1,216,48ZM96,64h64a32,32,0,0,0-64,0ZM200,48H173.25A47.93,47.93,0,0,1,176,64v8a8,8,0,0,1-8,8H88a8,8,0,0,1-8-8V64a47.93,47.93,0,0,1,2.75-16H56V216H200Z"/></svg><span>Веду сопровождение в цифровой платформе Biogenom, где у каждого клиента есть личная карта здоровья и пошаговый план.</span></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. Final call -->
-  <section class="slide final" id="contact" data-slide>
-    <div class="wrap">
-      <div class="panel rise">
-        <div class="panel-copy">
-          <h2 class="h2">Готовы разобраться?</h2>
-          <p class="lead">Напишите мне в Telegram. Я задам пару вопросов, чтобы понять, подходит ли вам формат, и отправлю ссылку для регистрации в Biogenom по моему коду.</p>
-        </div>
-        <div class="panel-act">
-          <a class="btn btn--light" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
-            <svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19Zm-61.14,36L78.15,126.35l-49.6-9.73ZM88,200V152.52l24.79,21.74Zm87.53,8L92.85,135.5l119-85.29Z"/></svg><span>Записаться на консультацию</span>
-          </a>
-          <p class="handle">Telegram: <a href="https://t.me/korotkova_masha" target="_blank" rel="noopener">@korotkova_masha</a></p>
-        </div>
+        <h2 class="h2 rise">Об авторе</h2>
+        <p class="lead rise" style="--d:1">Меня зовут Мария Короткова. Я клинический нутрициолог, эксперт в области питания с 20&#8209;летним стажем.</p>
+        <p class="rise" style="--d:2">Технолог пищевой промышленности, создатель компании «Super Food» по производству и доставке ПП-питания, ведущий специалист международного проекта здоровьесбережения граждан при поддержке коалиции БРИКС.</p>
+        <p class="rise" style="--d:3">Я знаю о весе после 40 не понаслышке. Я похудела в 52 года, вернула лёгкость и избавилась от многих проблем со здоровьем. В этом курсе я собрала систему, которая помогает мне и моим клиенткам оставаться здоровыми и молодыми.</p>
       </div>
     </div>
   </section>
@@ -441,6 +483,12 @@ h1,h2,h3,p{margin:0}
 
 <footer class="footer">
   <div class="wrap">
+    <p>Реквизиты: <span class="todo">ИП / самозанятая, ФИО, ИНН, ОГРНИП: добавить</span></p>
+    <div class="docs">
+      <details id="offer"><summary><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>Публичная оферта</summary><p><span class="todo">Текст документа будет добавлен перед запуском</span></p></details>
+      <details id="privacy"><summary><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>Политика конфиденциальности</summary><p><span class="todo">Текст документа будет добавлен перед запуском</span></p></details>
+      <details id="consent"><summary><svg class="ic " aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></svg>Согласие на обработку персональных данных</summary><p><span class="todo">Текст документа будет добавлен перед запуском</span></p></details>
+    </div>
     <p>Информация на сайте не является медицинской рекомендацией. Перед началом программы проконсультируйтесь с врачом. Результаты индивидуальны.</p>
     <p>© <span id="year">2026</span> Мария Короткова</p>
   </div>
@@ -461,6 +509,14 @@ h1,h2,h3,p{margin:0}
     }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
     rise.forEach(function(el){ io.observe(el); });
   }
+
+  // "Offer" link in the price block opens the document in the footer
+  document.querySelectorAll('[data-open]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var d = document.getElementById(a.getAttribute('data-open'));
+      if (d) d.open = true;
+    });
+  });
 
   // Nav border and active slide dot
   var nav = document.getElementById('nav');

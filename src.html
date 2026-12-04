@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Мария Короткова | Нутрициолог</title>
-<meta name="description" content="Нутрициолог Мария Короткова. Сопровождение в платформе Biogenom: детокс, противовоспалительный протокол, восполнение дефицитов, гормональная поддержка и питание без диет.">
+<title>Конструктор «Легкость 40+» | Мария Короткова</title>
+<meta name="description" content="Курс Марии Коротковой для женщин 40+: снижение веса без обвисаний, здоровый ЖКТ и прилив энергии без диет и запретов.">
 <meta name="theme-color" content="#f2f5f0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1a15" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="Мария Короткова | Нутрициолог">
-<meta property="og:description" content="Устали болеть каждый сезон? Разберёмся, что происходит с вашим организмом. Бесплатная консультация.">
+<meta property="og:title" content="Конструктор «Легкость 40+»">
+<meta property="og:description" content="Снижение веса без обвисаний, здоровый ЖКТ и прилив энергии после 40, без диет и запретов.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/maria-studio.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231f4a3a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23a8283f'/%3E%3C/svg%3E">
@@ -95,7 +95,7 @@ h1,h2,h3,p{margin:0}
 .lead{font-size:clamp(1.0625rem,1.5vw,1.3125rem);color:var(--muted);max-width:34em;text-wrap:pretty}
 .muted{color:var(--muted)}
 
-/* Button: pill, one label for one intent */
+/* Button: pill */
 .btn{
   display:inline-flex;align-items:center;gap:.7em;white-space:nowrap;
   background:var(--accent);color:var(--on-accent);text-decoration:none;
@@ -126,7 +126,7 @@ h1,h2,h3,p{margin:0}
 .brand b{font-size:1.0625rem;font-weight:600;letter-spacing:-.01em}
 .brand span{font-size:.8125rem;color:var(--muted)}
 .nav .btn{padding:.85em 1.25em;font-size:.9375rem;box-shadow:none}
-.nav .btn .ic--tg{display:none}
+.nav .btn .short{display:none}
 
 /* Side dots (presentation navigation) */
 .dots{position:fixed;right:clamp(10px,1.6vw,26px);top:50%;transform:translateY(-50%);z-index:30;display:none;flex-direction:column;gap:6px}
@@ -159,95 +159,118 @@ h1,h2,h3,p{margin:0}
   box-shadow:var(--shadow);
 }
 
-/* 2. Recognition */
-.know .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
-.know-head{display:flex;flex-direction:column;gap:28px}
+/* 2. Story */
+.story .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,96px);align-items:center}
+.story-quote{font-size:clamp(2rem,4.3vw,3.7rem);font-weight:600;line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+.story-quote em{font-style:normal;color:var(--accent)}
+.story-side{display:flex;flex-direction:column;gap:24px}
 .verdict{
   font-size:clamp(1.125rem,1.7vw,1.4rem);line-height:1.45;font-weight:500;
   padding:1.25em 1.4em;border-radius:var(--r-card);background:var(--berry-tint);max-width:28em;text-wrap:pretty;
 }
 .verdict b{color:var(--accent);font-weight:600}
-.symptoms{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
-.symptoms li{display:flex;align-items:center;gap:22px;padding:clamp(20px,3.4vh,32px) 0;border-top:1px solid var(--line);font-size:clamp(1.125rem,1.9vw,1.5rem);line-height:1.35;font-weight:500;letter-spacing:-.01em}
-.symptoms li:last-child{border-bottom:1px solid var(--line)}
-.symptoms .badge{width:64px;height:64px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center;flex:none}
-.symptoms .badge .ic{width:30px;height:30px}
 
-/* 3. How it works: bento */
-.how .wrap{display:flex;flex-direction:column;gap:clamp(28px,5vh,52px)}
-.how-head{display:flex;flex-direction:column;gap:14px;max-width:34em}
+/* 3. For whom */
+.know .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.checks li{display:flex;align-items:center;gap:20px;padding:clamp(16px,2.6vh,26px) 0;border-top:1px solid var(--line);font-size:clamp(1.0625rem,1.7vw,1.375rem);line-height:1.35;font-weight:500;letter-spacing:-.01em}
+.checks li:last-child{border-bottom:1px solid var(--line)}
+.badge{width:52px;height:52px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center;flex:none}
+.badge .ic{width:26px;height:26px}
+
+/* 4. Results: bento */
+.how .wrap{display:flex;flex-direction:column;gap:clamp(24px,4vh,44px)}
 .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(12px,1.6vw,20px)}
 .tile{
-  position:relative;border-radius:var(--r-card);padding:clamp(22px,2.6vw,34px);
-  display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:clamp(180px,26vh,250px);
+  position:relative;border-radius:var(--r-card);padding:clamp(20px,2.4vw,30px);
+  display:flex;flex-direction:column;justify-content:flex-end;gap:8px;min-height:clamp(130px,19vh,170px);
   transition:transform .45s var(--ease);
 }
 .tile:hover{transform:translateY(-4px)}
-.tile .num{font-size:clamp(2.6rem,4.4vw,4rem);font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--green);opacity:.9}
-.tile .ic-top{position:absolute;right:clamp(20px,2.4vw,30px);top:clamp(20px,2.4vw,30px);width:34px;height:34px;color:var(--green);opacity:.75}
-.tile p{color:var(--muted);margin-top:8px;max-width:30em}
-.tile--a{grid-column:span 2;background:var(--sage-1)}
-.tile--b{grid-column:span 4;background:var(--surface);box-shadow:var(--shadow)}
-.tile--c{grid-column:span 4;background:var(--sage-2)}
-.tile--d{grid-column:span 2;background:var(--berry-tint)}
-.tile--d .num,.tile--d .ic-top{color:var(--accent)}
-.how-note{display:flex;gap:14px;align-items:center;font-size:clamp(1.0625rem,1.5vw,1.25rem);font-weight:500;max-width:46em;text-wrap:pretty}
-.how-note .ic{width:28px;height:28px;color:var(--accent)}
+.tile .ic-top{position:absolute;right:clamp(18px,2.2vw,28px);top:clamp(18px,2.2vw,28px);width:34px;height:34px;color:var(--green);opacity:.75}
+.tile p{color:var(--muted);max-width:30em}
+.tile .big{font-size:clamp(1.75rem,3.2vw,2.75rem);font-weight:600;letter-spacing:-.03em;line-height:1.05;color:var(--green)}
+.t-a{grid-column:span 4;background:var(--sage-2)}
+.t-b{grid-column:span 2;background:var(--surface);box-shadow:var(--shadow)}
+.t-c{grid-column:span 2;background:var(--berry-tint)}
+.t-c .ic-top{color:var(--accent)}
+.t-d{grid-column:span 4;background:var(--sage-1)}
+.t-e{grid-column:span 3;background:var(--surface);box-shadow:var(--shadow)}
+.t-f{grid-column:span 3;background:var(--sage-2)}
 
-/* 4. Program: stairs */
-.program .wrap{display:flex;flex-direction:column;gap:clamp(36px,6vh,64px)}
-.program-head{display:flex;flex-direction:column;gap:14px;max-width:36em}
-.stairs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,1.4vw,18px);padding-bottom:clamp(0px,7vw,110px)}
-.stair{
-  background:var(--surface);border-radius:var(--r-card);padding:clamp(20px,2vw,28px);
-  display:flex;flex-direction:column;gap:16px;box-shadow:var(--shadow);
-  transition:transform .45s var(--ease);
+/* 5. Program: accordion */
+.program .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.program-side{display:flex;flex-direction:column;gap:28px}
+.bonus{display:flex;gap:16px;padding:1.2em 1.4em;border-radius:var(--r-card);background:var(--berry-tint);max-width:30em}
+.bonus .ic{width:30px;height:30px;color:var(--accent);margin-top:2px}
+.bonus b{display:block;font-weight:600}
+.mods{display:flex;flex-direction:column;gap:12px}
+.mod{background:var(--surface);border-radius:var(--r-card);box-shadow:var(--shadow);transition:background-color .3s}
+.mod summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;
+  padding:clamp(16px,2vw,22px) clamp(18px,2.2vw,28px);
 }
-.stair:nth-child(2){margin-top:clamp(0px,2.4vw,36px)}
-.stair:nth-child(3){margin-top:clamp(0px,4.8vw,72px)}
-.stair:nth-child(4){margin-top:clamp(0px,7.2vw,108px)}
-.stair:nth-child(5){margin-top:clamp(0px,9.6vw,144px);background:var(--green);color:var(--bg)}
-.stair .badge{width:52px;height:52px;border-radius:50%;background:var(--sage-1);color:var(--green);display:grid;place-items:center}
-.stair .badge .ic{width:26px;height:26px}
-.stair p{font-size:.9688rem;color:var(--muted);line-height:1.5}
-.stair:nth-child(5) p{color:color-mix(in srgb,var(--bg) 82%,transparent)}
-.stair:nth-child(5) .badge{background:color-mix(in srgb,var(--bg) 16%,transparent);color:var(--bg)}
-.stair:hover{transform:translateY(-5px)}
+.mod summary::-webkit-details-marker{display:none}
+.mod .n{font-size:.9rem;font-weight:600;color:var(--accent);min-width:4.6em}
+.mod .t{font-size:clamp(1.0625rem,1.5vw,1.25rem);font-weight:600;letter-spacing:-.01em;line-height:1.25;flex:1}
+.mod .caret{width:22px;height:22px;color:var(--green);transition:transform .4s var(--ease)}
+.mod[open] .caret{transform:rotate(180deg)}
+.mod .body{padding:0 clamp(18px,2.2vw,28px) clamp(18px,2.2vw,24px) calc(clamp(18px,2.2vw,28px) + 4.6em + 16px);color:var(--muted);text-wrap:pretty}
 
-/* 5. About */
-.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
-.about-photo img{
-  width:100%;max-width:470px;aspect-ratio:4/5;max-height:calc(100dvh - 190px);object-fit:cover;object-position:50% 38%;
-  border-radius:var(--r-img);box-shadow:var(--shadow);
-}
-.about-copy{display:flex;flex-direction:column;gap:clamp(18px,3vh,28px);max-width:36em}
-.focus{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
-.focus li{display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.7em 1.15em .7em .9em;font-weight:500}
-.focus .ic{width:22px;height:22px;color:var(--green)}
-.platform{display:flex;gap:16px;padding:1.2em 1.4em;border-radius:var(--r-card);background:var(--sage-1)}
-.platform .ic{width:30px;height:30px;color:var(--green);margin-top:2px}
+/* 6. Learning */
+.learn .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.learn-head{display:flex;flex-direction:column;gap:20px}
+.stat{display:flex;align-items:baseline;gap:.25em;flex-wrap:wrap;color:var(--green)}
+.stat b{font-size:clamp(5rem,12vw,10rem);font-weight:600;letter-spacing:-.06em;line-height:.9}
+.stat span{font-size:clamp(1.5rem,3vw,2.4rem);font-weight:600;letter-spacing:-.02em}
+.learn-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.learn-list li{display:flex;gap:20px;padding:clamp(16px,2.6vh,26px) 0;border-top:1px solid var(--line)}
+.learn-list li:last-child{border-bottom:1px solid var(--line)}
+.learn-list p{color:var(--muted);margin-top:4px;text-wrap:pretty}
+.learn-list a{color:var(--accent);font-weight:500;text-underline-offset:3px}
 
-/* 6. Final CTA */
-.final{padding-block:clamp(88px,11vh,120px) clamp(24px,4vh,40px)}
+/* 7. Price + 8. Author */
 .panel{
   position:relative;overflow:hidden;
   background:var(--panel);color:var(--panel-ink);border-radius:calc(var(--r-img) + 8px);
-  padding:clamp(36px,7vw,96px) clamp(24px,6vw,88px);
-  display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,72px);align-items:center;
+  padding:clamp(36px,6vw,88px) clamp(24px,6vw,88px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);align-items:center;
 }
 .panel::after{
   content:"";position:absolute;width:520px;height:520px;right:-140px;top:-180px;border-radius:50%;
   background:color-mix(in srgb,var(--panel-ink) 7%,transparent);pointer-events:none;
 }
 .panel > *{position:relative;z-index:1}
-.panel-copy{display:flex;flex-direction:column;gap:22px}
-.panel .lead{color:var(--panel-muted)}
+.panel-copy{display:flex;flex-direction:column;gap:24px}
+.prices{display:flex;align-items:center;gap:clamp(14px,2vw,28px);flex-wrap:wrap}
+.prices .old{font-size:clamp(1.5rem,2.6vw,2.2rem);font-weight:500;color:var(--panel-muted);text-decoration:line-through;text-decoration-thickness:2px}
+.prices .ic{width:32px;height:32px;color:var(--panel-muted)}
+.prices .new{font-size:clamp(3.5rem,8vw,6.5rem);font-weight:600;letter-spacing:-.05em;line-height:1}
 .panel-act{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
-.handle{color:var(--panel-muted);font-size:.9688rem}
-.handle a{color:var(--panel-ink);text-underline-offset:4px}
-.footer{padding-block:28px 36px;font-size:.875rem;color:var(--muted)}
-.footer .wrap{display:flex;flex-direction:column;gap:10px}
+.panel-act small{color:var(--panel-muted);font-size:.9375rem;line-height:1.5;max-width:26em}
+.panel-act small a{color:var(--panel-ink);text-underline-offset:3px}
+
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.about-photo img{
+  width:100%;max-width:470px;aspect-ratio:4/5;max-height:calc(100dvh - 190px);object-fit:cover;object-position:50% 38%;
+  border-radius:var(--r-img);box-shadow:var(--shadow);
+}
+.about-copy{display:flex;flex-direction:column;gap:clamp(16px,2.6vh,24px);max-width:38em}
+.about-copy p{color:var(--muted);text-wrap:pretty}
+.about-copy p.lead{color:var(--ink)}
+
+/* Footer */
+.footer{padding-block:32px 40px;font-size:.875rem;color:var(--muted)}
+.footer .wrap{display:flex;flex-direction:column;gap:14px}
 .footer p{max-width:60em;line-height:1.55}
+.docs{display:flex;flex-direction:column;border-top:1px solid var(--line);max-width:44em}
+.docs details{border-bottom:1px solid var(--line)}
+.docs summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:.8em 0}
+.docs summary::-webkit-details-marker{display:none}
+.docs summary .ic{width:16px;height:16px;transition:transform .3s var(--ease)}
+.docs details[open] summary .ic{transform:rotate(45deg)}
+.docs details p{padding:0 0 .9em 26px}
+.todo{background:var(--berry-tint);color:var(--accent);padding:.1em .4em;border-radius:6px;font-weight:500}
 
 /* Motion: hierarchy on load, reveal on scroll */
 @media (prefers-reduced-motion:no-preference){
@@ -258,38 +281,38 @@ h1,h2,h3,p{margin:0}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .btn,.tile,.stair,.btn .arrow{transition:none}
+  .btn,.tile,.btn .arrow,.mod .caret{transition:none}
 }
 
 /* Tablet and phone: every multi-column layout collapses to one column */
 @media (max-width:1023px){
-  .hero .wrap,.know .wrap,.about .wrap,.panel{grid-template-columns:1fr}
+  .hero .wrap,.story .wrap,.know .wrap,.program .wrap,.learn .wrap,.about .wrap,.panel{grid-template-columns:1fr}
   .slide{min-height:auto}
   .hero{min-height:100dvh}
   .hero-photo{justify-self:center;width:min(100%,420px)}
   .hero-photo img{max-height:none}
   .about-photo img{max-width:none;max-height:none}
   .bento{grid-template-columns:repeat(2,1fr)}
-  .tile--a,.tile--b,.tile--c,.tile--d{grid-column:span 1}
-  .stairs{grid-template-columns:repeat(2,1fr);padding-bottom:0}
-  .stair:nth-child(n){margin-top:0}
-  .stair:nth-child(5){grid-column:1/-1}
+  .bento .tile{grid-column:span 1}
+  .t-a,.t-d{grid-column:1/-1}
 }
 @media (max-width:640px){
   body{font-size:1rem}
-  .nav .btn span{display:none}
-  .nav .btn{padding:.8em;width:46px;height:46px;justify-content:center}
-  .nav .btn .ic--tg{display:block}
+  .nav .btn .long{display:none}
+  .nav .btn .short{display:inline}
   .nav .btn .arrow{display:none}
   .btn{white-space:normal;text-align:left}
-  .hero-copy .btn{width:100%;justify-content:center;text-align:center}
-  .hero .slide,.slide{padding-block:84px 44px}
+  .hero-copy .btn,.panel-act .btn{width:100%;justify-content:center;text-align:center}
+  .slide{padding-block:84px 44px}
   .hero{min-height:auto}
-  .bento,.stairs{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr}
+  .bento .tile,.t-a,.t-d{grid-column:auto}
   .tile{min-height:0}
-  .stair:nth-child(5){grid-column:auto}
-  .symptoms .badge{width:52px;height:52px}
-  .panel-act .btn{width:100%;justify-content:center}
+  .badge{width:44px;height:44px}
+  .mod summary{flex-wrap:wrap;gap:6px 12px}
+  .mod .n{min-width:0;width:100%}
+  .mod .caret{order:3}
+  .mod .body{padding-left:clamp(18px,2.2vw,28px)}
 }
 </style>
 </head>
@@ -299,21 +322,24 @@ h1,h2,h3,p{margin:0}
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Мария Короткова, на главный экран">
       <b>Мария Короткова</b>
-      <span>Нутрициолог</span>
+      <span>Клинический нутрициолог</span>
     </a>
-    <a class="btn" href="https://t.me/korotkova_masha" target="_blank" rel="noopener" aria-label="Записаться на консультацию в Telegram">
-      <span>Записаться на консультацию</span>{{i:telegram-logo|ic--tg}}{{i:arrow-up-right|arrow}}
+    <!-- Payment links: set PAY_URL in build.py -->
+    <a class="btn" href="{{PAY_URL}}" target="_blank" rel="noopener">
+      <span class="long">Забрать курс за 990&nbsp;₽</span><span class="short">Курс 990&nbsp;₽</span>{{i:arrow-up-right|arrow}}
     </a>
   </div>
 </header>
 
 <nav class="dots" aria-label="Разделы страницы">
   <a href="#top" class="on" aria-label="Начало"><span>Начало</span></a>
-  <a href="#know" aria-label="Знакомо?"><span>Знакомо?</span></a>
-  <a href="#how" aria-label="Как проходит сопровождение"><span>Как это работает</span></a>
+  <a href="#story" aria-label="Моя история"><span>Моя история</span></a>
+  <a href="#for" aria-label="Для кого курс"><span>Для кого</span></a>
+  <a href="#results" aria-label="Результаты"><span>Результаты</span></a>
   <a href="#program" aria-label="Программа"><span>Программа</span></a>
-  <a href="#about" aria-label="Обо мне"><span>Обо мне</span></a>
-  <a href="#contact" aria-label="Связаться"><span>Связаться</span></a>
+  <a href="#learning" aria-label="Как проходит обучение"><span>Обучение</span></a>
+  <a href="#price" aria-label="Стоимость"><span>Стоимость</span></a>
+  <a href="#about" aria-label="Об авторе"><span>Об авторе</span></a>
 </nav>
 
 <main>
@@ -321,119 +347,135 @@ h1,h2,h3,p{margin:0}
   <section class="slide hero" id="top" data-slide>
     <div class="wrap">
       <div class="hero-copy">
-        <p class="eyebrow rise" style="--d:0">Нутрициолог Мария Короткова</p>
-        <h1 class="h1 rise" style="--d:1">Устали болеть каждый сезон?</h1>
-        <p class="lead rise" style="--d:2">Разберёмся, что происходит с вашим организмом. Сопровождение в Biogenom и питание без диет.</p>
+        <p class="eyebrow rise" style="--d:0">Курс для женщин 40+</p>
+        <h1 class="h1 rise" style="--d:1">Конструктор «Легкость 40+»</h1>
+        <p class="lead rise" style="--d:2">Снижение веса без обвисаний, здоровый ЖКТ и прилив энергии после 40, без диет и запретов.</p>
         <div class="cta-row rise" style="--d:3">
-          <a class="btn" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
-            <span>Записаться на бесплатную консультацию</span>{{i:arrow-up-right|arrow}}
+          <a class="btn" href="{{PAY_URL}}" target="_blank" rel="noopener">
+            <span>Забрать курс за 990&nbsp;₽</span>{{i:arrow-up-right|arrow}}
           </a>
-          <small>Это бесплатно. Вы ни к чему не обязываетесь: просто посмотрим, подходит ли вам формат.</small>
+          <small>Спецпредложение для первых 20 участниц вместо 1&nbsp;900&nbsp;₽.</small>
         </div>
       </div>
       <div class="hero-photo rise" style="--d:2">
-        <img src="img/maria-studio.jpg" width="885" height="1280" alt="Мария Короткова, нутрициолог" fetchpriority="high">
+        <img src="img/maria-studio.jpg" width="885" height="1280" alt="Мария Короткова, клинический нутрициолог" fetchpriority="high">
       </div>
     </div>
   </section>
 
-  <!-- 2. Recognition -->
-  <section class="slide know" id="know" data-slide>
+  <!-- 2. Story / hook -->
+  <section class="slide story" id="story" data-slide>
     <div class="wrap">
-      <div class="know-head">
-        <h2 class="h2 rise">Вам это знакомо?</h2>
-        <p class="verdict rise" style="--d:1">Это не «слабый иммунитет». Это <b>сигнал, что в организме есть сбой</b>, который добавками не закрыть.</p>
+      <h2 class="story-quote rise">Я похудела в 52 года и <em>влезла в платье 20&#8209;летней давности.</em></h2>
+      <div class="story-side">
+        <p class="lead rise" style="--d:1">Секрет не в голодовках, а в правильном конструкторе продуктов.</p>
+        <p class="verdict rise" style="--d:2">За месяц по моим рекомендациям вы сбросите <b>4-6&nbsp;кг</b> и влезете в любимое платье к Новому году!</p>
       </div>
-      <ul class="symptoms">
-        <li class="rise" style="--d:1"><span class="badge">{{i:virus}}</span>Болею 3-4 раза в год, особенно в межсезонье</li>
-        <li class="rise" style="--d:2"><span class="badge">{{i:pill}}</span>Пью противовирусные и иммунные добавки, но всё равно болею</li>
-        <li class="rise" style="--d:3"><span class="badge">{{i:battery-low}}</span>После каждой простуды долго восстанавливаюсь: нет энергии, «туман в голове»</li>
+    </div>
+  </section>
+
+  <!-- 3. For whom -->
+  <section class="slide know" id="for" data-slide>
+    <div class="wrap">
+      <h2 class="h2 rise">Для кого этот курс</h2>
+      <ul class="checks">
+        <li class="rise" style="--d:0"><span class="badge">{{i:check}}</span>Вам 40, 50+, и старые методы похудения перестали работать</li>
+        <li class="rise" style="--d:1"><span class="badge">{{i:check}}</span>Вы устали от жёстких диет и срывов</li>
+        <li class="rise" style="--d:2"><span class="badge">{{i:check}}</span>Вы хотите сбросить 4-6&nbsp;кг за месяц и влезть в любимое платье к празднику</li>
+        <li class="rise" style="--d:3"><span class="badge">{{i:check}}</span>Вы боитесь, что кожа обвиснет, а лицо потеряет свежесть</li>
+        <li class="rise" style="--d:4"><span class="badge">{{i:check}}</span>Вас беспокоит тяжесть в животе, вздутие и упадок сил</li>
       </ul>
     </div>
   </section>
 
-  <!-- 3. How it works -->
-  <section class="slide how" id="how" data-slide>
+  <!-- 4. Results -->
+  <section class="slide how" id="results" data-slide>
     <div class="wrap">
-      <div class="how-head">
-        <h2 class="h2 rise">Как проходит сопровождение</h2>
-      </div>
+      <h2 class="h2 rise">Чем поможет курс</h2>
       <div class="bento">
-        <article class="tile tile--a rise" style="--d:0">
-          {{i:clipboard-text|ic-top}}
-          <span class="num">1</span>
-          <div><h3 class="h3">Регистрация в Biogenom</h3><p>Заполняете анкету о здоровье, это 15-20 минут.</p></div>
-        </article>
-        <article class="tile tile--b rise" style="--d:1">
-          {{i:chats-circle|ic-top}}
-          <span class="num">2</span>
-          <div><h3 class="h3">Бесплатная консультация со мной</h3><p>Разбираем вашу ситуацию и определяем, с чего начать.</p></div>
-        </article>
-        <article class="tile tile--c rise" style="--d:2">
-          {{i:path|ic-top}}
-          <span class="num">3</span>
-          <div><h3 class="h3">Поэтапная программа</h3><p>Детокс, противовоспалительный протокол, дефициты, гормональная поддержка, питание.</p></div>
-        </article>
-        <article class="tile tile--d rise" style="--d:3">
-          {{i:calendar-check|ic-top}}
-          <span class="num">4</span>
-          <div><h3 class="h3">Сопровождение в течение года</h3><p>Я вижу вашу карту в системе и корректирую план.</p></div>
-        </article>
+        <article class="tile t-a rise" style="--d:0">{{i:scales|ic-top}}<h3 class="big">Минус 4-6&nbsp;кг за месяц</h3><p>И любимое платье снова сидит идеально.</p></article>
+        <article class="tile t-b rise" style="--d:1">{{i:shield-check|ic-top}}<h3 class="h3">Вес не вернётся</h3><p>Вы измените сам подход к питанию.</p></article>
+        <article class="tile t-c rise" style="--d:2">{{i:sparkle|ic-top}}<h3 class="h3">Вы будете выглядеть моложе</h3><p>Сияющая кожа, свежий вид, без отёков.</p></article>
+        <article class="tile t-d rise" style="--d:3">{{i:barbell|ic-top}}<h3 class="big">Красивое тело без обвисаний</h3><p>Питание сохранит мышцы и упругость.</p></article>
+        <article class="tile t-e rise" style="--d:4">{{i:leaf|ic-top}}<h3 class="h3">Здоровый ЖКТ</h3><p>Забудете про вздутие и тяжесть.</p></article>
+        <article class="tile t-f rise" style="--d:5">{{i:lightning|ic-top}}<h3 class="h3">Постоянный прилив энергии</h3><p>И лёгкое пробуждение по утрам.</p></article>
       </div>
-      <p class="how-note rise">{{i:check}}<span>Без диет и запретов. С постепенным снижением веса и с пониманием, что делать, чтобы простуды перестали быть нормой.</span></p>
     </div>
   </section>
 
-  <!-- 4. Program -->
+  <!-- 5. Program -->
   <section class="slide program" id="program" data-slide>
     <div class="wrap">
-      <div class="program-head">
-        <h2 class="h2 rise">Программа идёт по этапам</h2>
-        <p class="lead rise" style="--d:1">Каждый следующий этап опирается на предыдущий.</p>
+      <div class="program-side">
+        <h2 class="h2 rise">Программа курса</h2>
+        <p class="bonus rise" style="--d:1">{{i:gift}}<span><b>Бонус</b>Интерактивная рабочая тетрадь с заданиями для отслеживания прогресса.</span></p>
       </div>
-      <ol class="stairs">
-        <li class="stair rise" style="--d:0"><span class="badge">{{i:drop}}</span><h3 class="h3">Детокс</h3><p>Бережно снижаем нагрузку на организм.</p></li>
-        <li class="stair rise" style="--d:1"><span class="badge">{{i:fire}}</span><h3 class="h3">Противовоспалительный протокол</h3><p>Работаем с воспалением, которое влияет на иммунный ответ.</p></li>
-        <li class="stair rise" style="--d:2"><span class="badge">{{i:puzzle-piece}}</span><h3 class="h3">Восполнение дефицитов</h3><p>Находим, чего организму не хватает, и восполняем.</p></li>
-        <li class="stair rise" style="--d:3"><span class="badge">{{i:flower-lotus}}</span><h3 class="h3">Гормональная поддержка</h3><p>Поддерживаем гормональный баланс.</p></li>
-        <li class="stair rise" style="--d:4"><span class="badge">{{i:bowl-food}}</span><h3 class="h3">Питание без диет</h3><p>Выстраиваем рацион, который можно соблюдать без запретов.</p></li>
-      </ol>
+      <div class="mods">
+        <details class="mod rise" style="--d:0" open>
+          <summary><span class="n">Модуль 1</span><span class="t">Основы стройности 40+</span>{{i:caret-down|caret}}</summary>
+          <p class="body">ГИ и ИИ простыми словами. Три кита: вода, интервалы между едой, режим. Стоп-продукты, которые убираем навсегда.</p>
+        </details>
+        <details class="mod rise" style="--d:1">
+          <summary><span class="n">Модуль 2</span><span class="t">Как работать с крупами, мясом и овощами</span>{{i:caret-down|caret}}</summary>
+          <p class="body">Формула идеальной тарелки и порядок еды. Как подготовить продукты перед готовкой, чтобы еда не вызывала тяжести и правильно усваивалась.</p>
+        </details>
+        <details class="mod rise" style="--d:2">
+          <summary><span class="n">Модуль 3</span><span class="t">Нормы БЖУ и разбор продуктов</span>{{i:caret-down|caret}}</summary>
+          <p class="body">Нормы белков, жиров и углеводов для женщин 40+. Польза и вред жиров, фастфуда, молочных продуктов и фруктов. Вред глютена и выпечки. Плюс готовые рационы на 2 недели, чтобы не думать, что готовить.</p>
+        </details>
+        <details class="mod rise" style="--d:3">
+          <summary><span class="n">Модуль 4</span><span class="t">План на 3-4 недели до праздника</span>{{i:caret-down|caret}}</summary>
+          <p class="body">Пошаговый календарь действий на каждый день. Как пройти новогодние застолья без срывов и не набрать вес.</p>
+        </details>
+      </div>
     </div>
   </section>
 
-  <!-- 5. About -->
+  <!-- 6. How learning goes -->
+  <section class="slide learn" id="learning" data-slide>
+    <div class="wrap">
+      <div class="learn-head">
+        <h2 class="h2 rise">Как проходит обучение</h2>
+        <div class="stat rise" style="--d:1"><b>6</b><span>месяцев доступа</span></div>
+        <p class="lead rise" style="--d:2">Достаточно, чтобы внедрить систему и закрепить результат.</p>
+      </div>
+      <ul class="learn-list">
+        <li class="rise" style="--d:0"><span class="badge">{{i:telegram-logo}}</span><div><h3 class="h3">Формат</h3><p>Закрытый Telegram-канал.</p></div></li>
+        <li class="rise" style="--d:1"><span class="badge">{{i:video-camera}}</span><div><h3 class="h3">Материалы</h3><p>Видео-уроки, PDF-шпаргалки, рационы и рабочая тетрадь.</p></div></li>
+        <li class="rise" style="--d:2"><span class="badge">{{i:chat-circle-text}}</span><div><h3 class="h3">Поддержка</h3><p>Под каждым уроком ссылка на мой личный Telegram (<a href="https://t.me/korotkova_masha" target="_blank" rel="noopener">@korotkova_masha</a>), куда можно написать вопросы по материалам курса. Для индивидуального сопровождения предусмотрен расширенный формат, подробности узнаете во время прохождения курса.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. Price -->
+  <section class="slide" id="price" data-slide>
+    <div class="wrap">
+      <div class="panel rise">
+        <div class="panel-copy">
+          <h2 class="h2">Спецпредложение для первых 20 участниц</h2>
+          <div class="prices"><span class="old">1&nbsp;900&nbsp;₽</span>{{i:arrow-right}}<span class="new">990&nbsp;₽</span></div>
+        </div>
+        <div class="panel-act">
+          <a class="btn btn--light" href="{{PAY_URL}}" target="_blank" rel="noopener">
+            <span>Оплатить 990&nbsp;₽ и влезть в любимое платье</span>{{i:arrow-up-right|arrow}}
+          </a>
+          <small>Нажимая кнопку, вы соглашаетесь с условиями <a href="#offer" data-open="offer">оферты</a>.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Author -->
   <section class="slide about" id="about" data-slide>
     <div class="wrap">
       <div class="about-photo rise">
         <img src="img/maria-outdoor.jpg" width="591" height="1150" alt="Мария Короткова на прогулке" loading="lazy">
       </div>
       <div class="about-copy">
-        <h2 class="h2 rise">Почему я</h2>
-        <p class="lead rise" style="--d:1">Я нутрициолог и эксперт в области питания. Работаю с причинами, а не с симптомами. Смотрю на то, что напрямую влияет на иммунный ответ:</p>
-        <ul class="focus rise" style="--d:2">
-          <li>{{i:fire}}Воспаление</li>
-          <li>{{i:puzzle-piece}}Дефициты</li>
-          <li>{{i:leaf}}Состояние кишечника</li>
-        </ul>
-        <p class="platform rise" style="--d:3">{{i:clipboard-text}}<span>Веду сопровождение в цифровой платформе Biogenom, где у каждого клиента есть личная карта здоровья и пошаговый план.</span></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. Final call -->
-  <section class="slide final" id="contact" data-slide>
-    <div class="wrap">
-      <div class="panel rise">
-        <div class="panel-copy">
-          <h2 class="h2">Готовы разобраться?</h2>
-          <p class="lead">Напишите мне в Telegram. Я задам пару вопросов, чтобы понять, подходит ли вам формат, и отправлю ссылку для регистрации в Biogenom по моему коду.</p>
-        </div>
-        <div class="panel-act">
-          <a class="btn btn--light" href="https://t.me/korotkova_masha" target="_blank" rel="noopener">
-            {{i:telegram-logo}}<span>Записаться на консультацию</span>
-          </a>
-          <p class="handle">Telegram: <a href="https://t.me/korotkova_masha" target="_blank" rel="noopener">@korotkova_masha</a></p>
-        </div>
+        <h2 class="h2 rise">Об авторе</h2>
+        <p class="lead rise" style="--d:1">Меня зовут Мария Короткова. Я клинический нутрициолог, эксперт в области питания с 20&#8209;летним стажем.</p>
+        <p class="rise" style="--d:2">Технолог пищевой промышленности, создатель компании «Super Food» по производству и доставке ПП-питания, ведущий специалист международного проекта здоровьесбережения граждан при поддержке коалиции БРИКС.</p>
+        <p class="rise" style="--d:3">Я знаю о весе после 40 не понаслышке. Я похудела в 52 года, вернула лёгкость и избавилась от многих проблем со здоровьем. В этом курсе я собрала систему, которая помогает мне и моим клиенткам оставаться здоровыми и молодыми.</p>
       </div>
     </div>
   </section>
@@ -441,6 +483,12 @@ h1,h2,h3,p{margin:0}
 
 <footer class="footer">
   <div class="wrap">
+    <p>Реквизиты: <span class="todo">ИП / самозанятая, ФИО, ИНН, ОГРНИП: добавить</span></p>
+    <div class="docs">
+      <details id="offer"><summary>{{i:plus}}Публичная оферта</summary><p><span class="todo">Текст документа будет добавлен перед запуском</span></p></details>
+      <details id="privacy"><summary>{{i:plus}}Политика конфиденциальности</summary><p><span class="todo">Текст документа будет добавлен перед запуском</span></p></details>
+      <details id="consent"><summary>{{i:plus}}Согласие на обработку персональных данных</summary><p><span class="todo">Текст документа будет добавлен перед запуском</span></p></details>
+    </div>
     <p>Информация на сайте не является медицинской рекомендацией. Перед началом программы проконсультируйтесь с врачом. Результаты индивидуальны.</p>
     <p>© <span id="year">2026</span> Мария Короткова</p>
   </div>
@@ -461,6 +509,14 @@ h1,h2,h3,p{margin:0}
     }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
     rise.forEach(function(el){ io.observe(el); });
   }
+
+  // "Offer" link in the price block opens the document in the footer
+  document.querySelectorAll('[data-open]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var d = document.getElementById(a.getAttribute('data-open'));
+      if (d) d.open = true;
+    });
+  });
 
   // Nav border and active slide dot
   var nav = document.getElementById('nav');
