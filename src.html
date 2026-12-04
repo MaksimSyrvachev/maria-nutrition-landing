@@ -277,6 +277,9 @@ h1,h2,h3,p{margin:0}
 .about-copy p{color:var(--muted);text-wrap:pretty}
 .about-copy p.lead{color:var(--ink)}
 
+.about-copy a.inline{color:var(--accent);font-weight:500;text-underline-offset:3px}
+.footer .req{color:var(--ink);line-height:1.7}
+
 /* Footer */
 .footer{padding-block:32px 40px;font-size:.875rem;color:var(--muted)}
 .footer .wrap{display:flex;flex-direction:column;gap:14px}
@@ -387,7 +390,7 @@ h1,h2,h3,p{margin:0}
     <div class="wrap">
       <h2 class="story-quote rise">Я похудела в 52 года и <em>влезла в платье 20&#8209;летней давности.</em></h2>
       <div class="story-side">
-        <p class="lead rise" style="--d:1">Секрет не в голодовках, а в правильном конструкторе продуктов.</p>
+        <p class="lead rise" style="--d:1">Секрет не в голодовках, а в правильном конструкторе подбора продуктов.</p>
         <p class="verdict rise" style="--d:2">За месяц по моим рекомендациям вы сбросите <b>4-6&nbsp;кг</b> и влезете в любимое платье к Новому году!</p>
       </div>
     </div>
@@ -514,7 +517,7 @@ h1,h2,h3,p{margin:0}
       <div class="about-copy">
         <h2 class="h2 rise">Об авторе</h2>
         <p class="lead rise" style="--d:1">Меня зовут Мария Короткова. Я клинический нутрициолог, эксперт в области питания с 20&#8209;летним стажем.</p>
-        <p class="rise" style="--d:2">Технолог пищевой промышленности, создатель компании «Super Food» по производству и доставке ПП-питания, ведущий специалист международного проекта здоровьесбережения граждан при поддержке коалиции БРИКС.</p>
+        <p class="rise" style="--d:2">Технолог пищевой промышленности, создатель компании <a class="inline" href="https://superfood62.ru" target="_blank" rel="noopener">«Super Food»</a> по производству и доставке ПП-питания, ведущий специалист международного проекта здоровьесбережения граждан при поддержке коалиции БРИКС.</p>
         <p class="rise" style="--d:3">Я знаю о весе после 40 не понаслышке. Я похудела в 52 года, вернула лёгкость и избавилась от многих проблем со здоровьем. В этом курсе я собрала систему, которая помогает мне и моим клиенткам оставаться здоровыми и молодыми.</p>
       </div>
     </div>
@@ -523,7 +526,7 @@ h1,h2,h3,p{margin:0}
 
 <footer class="footer">
   <div class="wrap">
-    <p>Реквизиты: <span class="todo">ИП / самозанятая, ФИО, ИНН, ОГРНИП: добавить</span></p>
+    <p class="req">ИП Короткова Мария Александровна<br>ИНН 623101638323<br>ОГРНИП 309623403000049</p>
     <div class="docs">
       <details id="offer"><summary>{{i:plus}}Публичная оферта</summary><p><span class="todo">Текст документа будет добавлен перед запуском</span></p></details>
       <details id="privacy"><summary>{{i:plus}}Политика конфиденциальности</summary><p><span class="todo">Текст документа будет добавлен перед запуском</span></p></details>
