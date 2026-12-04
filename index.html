@@ -170,6 +170,24 @@ h1,h2,h3,p{margin:0}
 }
 .verdict b{color:var(--accent);font-weight:600}
 
+
+/* 2b. Before / after */
+.ba .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.ba-copy{display:flex;flex-direction:column;gap:20px}
+.ba-copy small{color:var(--muted);font-size:.9375rem;line-height:1.5}
+.ba-photos{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:clamp(14px,2vw,28px);justify-content:start;align-items:start}
+.ba figure{margin:0}
+.ba figure:nth-child(2){margin-top:clamp(0px,5vh,56px)}
+.ba figure img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:50% 0;border-radius:var(--r-img);box-shadow:var(--shadow)}
+.ba figcaption{margin-top:14px;font-size:clamp(1.125rem,1.6vw,1.375rem);font-weight:600;letter-spacing:-.01em}
+.ba figure:nth-child(2) figcaption{color:var(--accent)}
+.ba figure:nth-child(1) img{filter:saturate(.9)}
+@media (prefers-reduced-motion:no-preference){
+  /* the "after" photo is revealed with a wipe: the change is what the slide is about */
+  .ba figure:nth-child(2) img{clip-path:inset(0 100% 0 0);transition:clip-path 1.4s var(--ease) .35s}
+  .ba figure:nth-child(2).in img{clip-path:inset(0 0 0 0)}
+}
+
 /* 3. For whom */
 .know .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
 .checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
@@ -286,7 +304,7 @@ h1,h2,h3,p{margin:0}
 
 /* Tablet and phone: every multi-column layout collapses to one column */
 @media (max-width:1023px){
-  .hero .wrap,.story .wrap,.know .wrap,.program .wrap,.learn .wrap,.about .wrap,.panel{grid-template-columns:1fr}
+  .hero .wrap,.story .wrap,.ba .wrap,.know .wrap,.program .wrap,.learn .wrap,.about .wrap,.panel{grid-template-columns:1fr}
   .slide{min-height:auto}
   .hero{min-height:100dvh}
   .hero-photo{justify-self:center;width:min(100%,420px)}
@@ -334,6 +352,7 @@ h1,h2,h3,p{margin:0}
 <nav class="dots" aria-label="Разделы страницы">
   <a href="#top" class="on" aria-label="Начало"><span>Начало</span></a>
   <a href="#story" aria-label="Моя история"><span>Моя история</span></a>
+  <a href="#result" aria-label="До и после"><span>До и после</span></a>
   <a href="#for" aria-label="Для кого курс"><span>Для кого</span></a>
   <a href="#results" aria-label="Результаты"><span>Результаты</span></a>
   <a href="#program" aria-label="Программа"><span>Программа</span></a>
@@ -370,6 +389,27 @@ h1,h2,h3,p{margin:0}
       <div class="story-side">
         <p class="lead rise" style="--d:1">Секрет не в голодовках, а в правильном конструкторе продуктов.</p>
         <p class="verdict rise" style="--d:2">За месяц по моим рекомендациям вы сбросите <b>4-6&nbsp;кг</b> и влезете в любимое платье к Новому году!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2b. Before / after -->
+  <section class="slide ba" id="result" data-slide>
+    <div class="wrap">
+      <div class="ba-copy">
+        <h2 class="h2 rise">До и после</h2>
+        <p class="lead rise" style="--d:1">Я знаю, о чём говорю: это мои фотографии.</p>
+        <small class="rise" style="--d:2">Фото автора курса. Результаты индивидуальны.</small>
+      </div>
+      <div class="ba-photos">
+        <figure class="rise" style="--d:1">
+          <img src="img/before.jpg" width="591" height="1280" alt="Мария Короткова до 50 лет, в синем платье" loading="lazy">
+          <figcaption>До 50 лет</figcaption>
+        </figure>
+        <figure class="rise" style="--d:3">
+          <img src="img/after.jpg" width="590" height="1280" alt="Мария Короткова после 55 лет, в бордовом платье" loading="lazy">
+          <figcaption>После 55 лет</figcaption>
+        </figure>
       </div>
     </div>
   </section>
