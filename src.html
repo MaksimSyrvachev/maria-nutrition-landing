@@ -219,6 +219,7 @@ h1,h2,h3,p{margin:0}
 /* 5. Program: accordion */
 .program .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
 .program-side{display:flex;flex-direction:column;gap:28px}
+.bonuses{display:flex;flex-direction:column;gap:12px}
 .bonus{display:flex;gap:16px;padding:1.2em 1.4em;border-radius:var(--r-card);background:var(--berry-tint);max-width:30em}
 .bonus .ic{width:30px;height:30px;color:var(--accent);margin-top:2px}
 .bonus b{display:block;font-weight:600}
@@ -451,7 +452,10 @@ h1,h2,h3,p{margin:0}
     <div class="wrap">
       <div class="program-side">
         <h2 class="h2 rise">Программа курса</h2>
-        <p class="bonus rise" style="--d:1">{{i:gift}}<span><b>Бонус</b>Интерактивная рабочая тетрадь с заданиями для отслеживания прогресса.</span></p>
+        <div class="bonuses">
+          <p class="bonus rise" style="--d:1">{{i:gift}}<span><b>Бонус-гайд</b>«Спасение печени в праздники в период застолья», чтобы встретить Новый год легко.</span></p>
+          <p class="bonus rise" style="--d:2">{{i:notebook}}<span><b>Интерактивная рабочая тетрадь</b>Ваш личный дневник привычек и замеров.</span></p>
+        </div>
       </div>
       <div class="mods">
         <details class="mod rise" style="--d:0" open>
@@ -467,7 +471,7 @@ h1,h2,h3,p{margin:0}
           <p class="body">Нормы белков, жиров и углеводов для женщин 40+. Польза и вред жиров, фастфуда, молочных продуктов и фруктов. Вред глютена и выпечки. Плюс готовые рационы на 2 недели, чтобы не думать, что готовить.</p>
         </details>
         <details class="mod rise" style="--d:3">
-          <summary><span class="n">Модуль 4</span><span class="t">План на 3-4 недели до праздника</span>{{i:caret-down|caret}}</summary>
+          <summary><span class="n">Модуль 4</span><span class="t">Пошаговый план на 30 дней (с видео-сопровождением от Марии)</span>{{i:caret-down|caret}}</summary>
           <p class="body">Пошаговый календарь действий на каждый день. Как пройти новогодние застолья без срывов и не набрать вес.</p>
         </details>
       </div>
