@@ -3,7 +3,7 @@ import re, pathlib
 
 root = pathlib.Path(__file__).parent
 # Payment link for all "buy" buttons. Replace with the real payment URL when it exists.
-PAY_URL = "https://auth.robokassa.ru/merchant/Invoice/XzJ1RekQkECqoDfShPOUcw"
+PAY_URL = "https://auth.robokassa.ru/merchant/Invoice/67ZhXDWYxUyVAOFLMHFrzA"
 
 src = (root / "src.html").read_text(encoding="utf-8")
 
